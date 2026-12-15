@@ -85,3 +85,9 @@ Gewählt ist die räumliche Hausecke B. Die beiden M teilen sich eine Kante. Ori
 ## Veröffentlichen
 
 GitHub Pages veröffentlicht main direkt unter https://masters.kaderwerk.pro/. DNS und HTTPS sind eingerichtet. Beim nächsten Update nach dem Push Live-Inhalt, Menü, Medien und Linkvorschau prüfen.
+
+## 15.12.2026 | Vom Mittelkreis ins Duell
+
+- [x] Hallenmotiv und Ballstudie verbunden. Dunkle Umrandungen und Glanz reduziert, ein MM im Schlussbild. Übergänge zu Shootout, Galerie und Kontakt per CSS. Bei reduzierter Bewegung steht das Motiv still.
+- [x] Lokaler Chrome-Test bei 320, 390, 768, 1024 und 1280 Pixeln mit beiden Bewegungseinstellungen. Vor- und Rücklauf der Kugel bei 390 und 1280 geprüft.
+- [ ] Echte Geräte und Rückmeldung aus der Partnerpräsentation stehen aus. Die Kugel ist ein gerenderter Entwurf. Die Naht ist in die Textur gezeichnet.
