@@ -21,6 +21,12 @@ UEBERGABE.md diese Datei
 
 Die Seite führt von der Tribüne über den Hallenvergleich und das Shootout zum Auftritt, den Partnerideen und dem Kontakt. Das Skript steuert das Mobilmenü, den Vergleich und eine lokale Fünf-Sekunden-Demo. Keine Datenerfassung und kein Mailversand. Links öffnen das eigene Mailprogramm.
 
+## Kreativrunde 15.12.2026
+
+Agenten für Bildregie, Partner und Helfer haben unabhängig geprüft. Der erste Bildschirm zeigt spielnacht.webp als KI-Lichtstudie, das Spielprinzip und die Direkteinstiege in die Präsentation und die Bandenprobe. Drei Hallenansichten: Original, Kunstrasen und Finale. Der Ball ist beim Shootout. Helfer können ihren Wunschbereich per Mailentwurf mitteilen. Die früheren Ausführungen zum Einstieg sind historisch. Prüfroutine für Folgerunden in AGENTS.md.
+
+Gegenprüfung: Browser bei 320, 390, 768, 1024 und 1280 px, Präsentation auch bei 901 px. Alle sechs PDF-Seiten gerendert und geprüft. Beim Umschalten die Sichtbarkeit aller Ebenen kontrollieren, da img mit display:block das hidden-Attribut überstimmen kann. Ausstehend: echte Rückmeldung von Partner und Helfer aus der Region.
+
 ## Präsentation für Partnergespräche
 
 Sechs manuell gesteuerte Folien. Die Navigation öffnet die erste Folie, der Partnerbereich direkt die Bandenprobe. Weiter per Tastatur, Wischen oder Schaltflächen. Eingaben für Musterflächen werden ausschließlich als Text im offenen Dialog verwendet und beim Schließen geleert. Der Download img/masters-pitch.pdf enthält neutrale Beispiele. Bei Änderungen an den Folien die PDF separat nachziehen und alle sechs Seiten prüfen.
