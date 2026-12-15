@@ -39,3 +39,7 @@ Die Webfonts werden lokal ausgeliefert. Lizenztexte liegen neben den Dateien in 
 ## Abnahme
 
 Chrome bei 320, 390, 768, 1024 und 1280 px in beiden Bewegungsmodi. Tastaturfokus nach Schließen, echte Touch-Ereignisse in der Geräteemulation, Hallenwahl, Galerie, sechs Folien, Firmenlöschung, Kontaktlinks, PDF und Timer prüfen. Einen echten iPhone-Test und Rückmeldungen von Gästen getrennt dokumentieren. Eine Bildstudie ist keine Aufnahme eines durchgeführten Turniers.
+
+## Der Ball als Scrollszene
+
+Die Konstruktion orientiert sich am [Brillant APS von Derbystar](https://www.derbystar.de/products/dfb-brillant-aps). Die Grafik ist eine eigenständige Masters-Studie ohne Ausrüsterzusage. Eine Kugelprojektion berechnet aus dem Blickwinkel für jedes sichtbare Pixel die Position auf der Textur img/masters-panels.webp. Rotation, Licht, Material und Schatten sind getrennt. Das Muster besteht aus zwölf Fünfecken und zwanzig Sechsecken. Der Scrollweg steuert den Winkel in beiden Richtungen. Bei reduzierter Bewegung gilt das Endbild. Bei fehlender Canvas-Unterstützung bleibt eine statische Ballaufnahme.

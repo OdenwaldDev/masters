@@ -152,6 +152,21 @@ h1 span:first-child{clip-path:inset(-25% -10% -1% -10%)}h1 span:last-child{clip-
 }
 @media(min-width:901px) and (max-height:590px){.transformer{position:static;max-width:100%}.details article{min-height:230px}}
 @media(prefers-reduced-motion:reduce){.details{padding-bottom:0}.hall{padding-bottom:0}.details article{min-height:auto}.transformer{position:static;max-width:100%}}
+.orbit{height:225svh;background:#0a0e12;position:relative;--roll:0deg;--grow:1;--open:0;--draw:1}
+.studio{height:100svh;min-height:440px;position:sticky;top:0;isolation:isolate;overflow:hidden;display:grid;place-items:center;background:radial-gradient(ellipse at 48% 40%,#303b42,#10171d 52%,#06090c 90%)}
+.sphere{width:min(43vw,62svh,790px);aspect-ratio:1;position:relative;z-index:2;display:grid;place-items:center}
+.sphere:after{content:'';position:absolute;inset:auto 0 -7%;height:13%;background:#000;filter:blur(19px);border-radius:100%;opacity:.8;transform:scaleX(var(--grow));z-index:-1}
+.sphere canvas{width:100%;height:100%;display:block;transform:rotate(var(--roll)) scale(var(--grow));opacity:0}
+.orbit.ready canvas{opacity:1}.orbit.ready .backup{display:none}.backup{position:absolute;width:100%;border-radius:50%;aspect-ratio:1;object-fit:cover}
+.studio .word{font:400 min(18vw,31svh)/1 Anton;letter-spacing:-.04em;text-transform:uppercase;position:absolute;white-space:nowrap;display:flex;gap:.03em;opacity:.97}
+.word span:first-child{transform:translateX(calc(-20vw * var(--open)))}.word span+span{color:var(--orange);transform:translateX(calc(13vw * var(--open)))}
+.construction{position:absolute;inset:0;width:100%;height:100%;z-index:-1;stroke:#ffffff42;fill:none;stroke-width:1;stroke-dasharray:1;stroke-dashoffset:var(--draw)}
+.studio .row{position:absolute;bottom:6%;left:var(--pad);right:var(--pad);align-items:flex-end}.studio p{font-size:clamp(14px,1.3vw,20px);max-width:31ch}.studio .tag{position:absolute;top:15%;left:var(--pad)}.studio .row small{color:#afb6bd}
+@media(max-width:700px){.sphere{width:min(76vw,47svh)}.studio .word{font-size:21vw;transform:translateY(calc(-26svh * var(--open)))}.word span:first-child,.word span+span{transform:none}.studio .row{align-items:flex-start;flex-direction:column;gap:8px}.studio .tag{top:16%}.studio .row small{font-size:10px}.studio p{font-size:15px}.studio .row{bottom:8%}}
+@media(prefers-reduced-motion:reduce),(max-height:470px){.orbit{height:auto}.studio{position:relative;height:min(800px,100svh);min-height:490px}}
+
+@media(min-width:701px){.studio .word{transform:translateY(calc(-29svh * var(--open))) scale(calc(1 - .48 * var(--open)))}.studio .word span:first-child,.studio .word span+span{transform:none}.sphere{transform:translateY(calc(5svh * var(--open)))}}
+@media(max-width:700px){.studio .word{transform:translateY(calc(-24svh * var(--open))) scale(calc(1 - .29 * var(--open)))}.studio .tag{top:max(76px,12%)}.sphere{transform:translateY(calc(3svh * var(--open)))}}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="mm" viewBox="0 0 160 121"><path fill="#ff6036" d="M0 90L0 30L21 25.27L41 54.77L61 16.27L80 12L80 120L62 113.25L62 48.05L41 82.78L20 57.5L20 97.5Z"/><path fill="#ce321b" d="M160 90L160 30L139 25.27L119 54.77L99 16.27L80 12L80 120L98 113.25L98 48.05L119 82.78L140 57.5L140 97.5Z"/></symbol></defs></svg>
@@ -179,6 +194,13 @@ h1 span:first-child{clip-path:inset(-25% -10% -1% -10%)}h1 span:last-child{clip-
 <div class="details"><article><small>01 / Aufbau</small><h3>Rasen bis zur Bande</h3><p>Auf den geschützten Hallenboden kommt ein mobiler Kunstrasen. Die Bande hält den Ball im Spiel. Hinter den Toren fangen Netze hohe Schüsse ab.</p></article>
 <article><small>02 / Anpfiff</small><h3>Freie Sicht von oben</h3><p>Die neue Bande bleibt unterhalb der vorhandenen Werbetafeln. Von der Tribüne aus sollen beide Tore und die Hallenanzeige sichtbar bleiben.</p></article>
 <article><small>03 / Finale</small><h3>Ein Platz für die Kamera</h3><p>Wir wollen das Spiel von der Mittellinie aus übertragen. Ob der Stream auf YouTube oder Twitch läuft, entscheiden wir nach der Technikprobe.</p></article></div></div></div></section>
+<section id="ball" class="orbit" aria-label="Ballentwurf der Mörlenbach Masters"><div class="studio">
+<div class="tag">Der Masters-Ball　/　Designstudie</div>
+<svg class="construction" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path pathLength="1" d="M600 0V800M0 400H1200"/><circle pathLength="1" cx="600" cy="400" r="330"/><circle pathLength="1" cx="600" cy="400" r="309"/></svg>
+<div class="word" aria-hidden="true"><span>AN</span><span>PFIFF</span></div>
+<div class="sphere"><img class="backup" alt="" src="img/mm-ball.webp" loading="lazy"><canvas role="img" aria-label="Masters-Ball mit 32 Paneelen und orangefarbenem Masters-Zeichen"></canvas></div>
+<div class="row"><p>Zwölf Fünfecke. Zwanzig Sechsecke. Und die beiden M aus Mörlenbach.</p><small>Ballentwurf · Ausrüster offen</small></div>
+</div></section>
 <section class="split" id="format"><div class="arena">
 <img src="img/spielball.webp" alt="Ball am Spielfeldrand vor der Masters-Bande" loading="lazy">
 <div class="displayclock"><small>Shootout / Demo</small><div class="dial"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="95"/><circle class="progress" cx="100" cy="100" r="95" pathLength="100"/></svg><output aria-label="Sekunden" aria-live="off">05</output></div>
@@ -349,6 +371,7 @@ function switchScene(i){
 }
 buttons.forEach((b,i)=>b.addEventListener('click',e=>{if(e.isTrusted)manual=true;switchScene(i)}));
 function paint(){
+ orbitFrame();
  pending=false;
  const top=scrollY,screen=innerHeight;
  navBar.style.setProperty('--read',top/Math.max(1,document.documentElement.scrollHeight-screen));
@@ -368,7 +391,7 @@ function queuePaint(){if(!pending){pending=true;requestAnimationFrame(paint)}}
 addEventListener('scroll',queuePaint,{passive:true});addEventListener('resize',queuePaint);
 buttons.forEach(b=>b.addEventListener('click',queuePaint));
 quiet.addEventListener('change',()=>{if(quiet.matches){animations.forEach(a=>a.cancel());stopCover()}queuePaint()});
-paint();
+queuePaint();
 if('IntersectionObserver' in window){
  const observe=new IntersectionObserver(entries=>entries.forEach(e=>{
  if(!e.isIntersecting)return;
@@ -386,4 +409,55 @@ if('IntersectionObserver' in window){
  }),{rootMargin:'0px 0px -5% 0px',threshold:.05});
  document.querySelectorAll('.facts,.intro h2,.arena,.gallery,.options article,.crew a,.reach h3,#format h2').forEach(el=>observe.observe(el));
 }
+/* Orbit around the vertical axis of the textured sphere. Only repaint on a changed scroll angle. */
+const stage=document.querySelector('.orbit'),canvas=stage.querySelector('canvas'),face=canvas.getContext('2d',{alpha:true});
+const surface=new Image();surface.src='img/masters-panels.webp';
+let ballRender=null;
+function prepareBall(){
+ if(!face||!surface.naturalWidth)return;
+ const W=surface.naturalWidth,H=surface.naturalHeight,tex=document.createElement('canvas');
+ tex.width=W;tex.height=H;
+ const t=tex.getContext('2d',{willReadFrequently:true});t.drawImage(surface,0,0);
+ const src=t.getImageData(0,0,W,H).data,N=canvas.width=canvas.height=innerWidth<700?480:720;
+ const dest=face.createImageData(N,N),rgba=dest.data,idx=new Int32Array(N*N),shade=new Uint16Array(N*N),shine=new Uint8Array(N*N),rim=new Uint8Array(N*N);
+ const ranges=[];
+ for(let j=0;j<N;j++){
+  const y=1-(2*j+1)/N,lim=Math.sqrt(1-y*y),start=Math.ceil((1-lim)*N/2-.5),end=N-start;
+  ranges.push([j*N+start,j*N+end]);
+  const v=Math.floor(H*(.5-Math.asin(y)/Math.PI))*W;
+  for(let i=start;i<end;i++){
+   const k=j*N+i,x=(2*i+1)/N-1,z=Math.sqrt(Math.max(0,1-x*x-y*y));
+   idx[k]=v+Math.floor(W*(1+Math.atan2(x,z)/(2*Math.PI)))%W;
+   shade[k]=Math.round(256*(.17+.84*Math.max(0,.18-.47*x+.66*y+.52*z)+.115*Math.max(0,-y)));
+   shine[k]=Math.min(190,62*Math.pow(Math.max(0,-.34*x+.51*y+.79*z),28)+55*Math.pow(1-z,3)*Math.max(0,y+.32));
+   rim[k]=Math.min(200,190*Math.pow(1-z,2.1)*Math.max(0,x-y*.2));
+   rgba[k*4+3]=Math.min(255,z*z*N*65)
+  }
+ }
+ let last=-1;
+ ballRender=angle=>{
+  const off=Math.round((angle+2)*W)%W;
+  if(off===last)return;last=off;
+  for(let [a,b] of ranges)for(let k=a;k<b;k++){
+   let base=idx[k],u=base%W+off,s=(base+off-(u>=W?W:0))*4,d=k*4,l=shade[k],h=shine[k],edge=rim[k];
+   rgba[d]=(src[s]*l>>8)+h+edge;rgba[d+1]=(src[s+1]*l>>8)+h+edge*.32;rgba[d+2]=(src[s+2]*l>>8)+h+edge*.13;
+  }
+  face.putImageData(dest,0,0)
+ };
+ stage.classList.add('ready');orbitFrame();
+}
+function orbitFrame(){
+ const rect=stage.getBoundingClientRect();
+ if(rect.top>innerHeight||rect.bottom<0)return;
+ const progress=(quiet.matches||innerHeight<=470) ? 1 : Math.max(0,Math.min(1,-rect.top/Math.max(1,rect.height-innerHeight)));
+ const spin=.5-.5*Math.cos(Math.PI*progress);
+ stage.style.setProperty('--spin',spin);
+ stage.style.setProperty('--roll',(spin*78-39)+'deg');
+ stage.style.setProperty('--grow',String(.76+Math.sin(progress*Math.PI)*.28));
+ stage.style.setProperty('--draw',1-progress);
+ stage.style.setProperty('--open',Math.min(1,Math.max(0,(progress-.55)*2.25)));
+ if(ballRender)ballRender(.09+spin*1.248);
+}
+const wakeBall=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){wakeBall.disconnect();surface.decode().then(prepareBall).catch(()=>{})}},{rootMargin:'700px'});
+wakeBall.observe(stage);orbitFrame();
 </script></body></html>
