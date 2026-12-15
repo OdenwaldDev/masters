@@ -21,6 +21,10 @@ UEBERGABE.md diese Datei
 
 Die Seite führt von der Tribüne über den Hallenvergleich und das Shootout zum Auftritt, den Partnerideen und dem Kontakt. Das Skript steuert das Mobilmenü, den Vergleich und eine lokale Fünf-Sekunden-Demo. Keine Datenerfassung und kein Mailversand. Links öffnen das eigene Mailprogramm.
 
+## Zweite Runde
+
+Einstieg mit Spielball, Modus im Entwurf und getrennten Zugängen für Hallenansicht und Partner. Vergrößerbare Galerie mit Pfeiltasten und Escape. Geprüfte Vorbilder: https://www.theiconleague.com/ und https://ballerleague.uk/en. Keine fremden Logos oder Turnierdaten übernommen.
+
 ## Gestaltungsstand 15.12.2026
 
 Gewählt ist die räumliche Hausecke B. Die beiden M teilen sich eine Kante. Originalpfade im Symbol #mm sowie in img/mm-glut.svg. Nicht mit älteren Logoentwürfen mischen. Glut #FF6036, Schatten #CE321B, Nacht #101920 und Papier #F6F2E9. Anton wird lokal mit Lizenz ausgeliefert. Die Wortmarke ist in Pfade umgewandelt.
@@ -28,7 +32,7 @@ Gewählt ist die räumliche Hausecke B. Die beiden M teilen sich eine Kante. Ori
 * Partner als einheitliche Bezeichnung, keine Gedankenstriche, keine Telefonnummern. Kontakt ausschließlich fussball@sv-moerlenbach.de.
 * Zahlen nur mit Beleg. Spielzeit und Regeln sind Ideen. Keine Zusagen zu Reichweite, Spielstätte, Preisen, Mannschaften oder Terminen.
 * Keine Canva-Bilder. Keine echten Spielernamen oder erkennbaren Kinder. Der Fokus liegt auf der Halle und dem Aufbau. Die frühere Personenserie wurde verworfen.
-* halle-bestand.webp ist das bereitgestellte Foto 04. halle-plan.webp ist eine KI-Studie auf dieser Basis. Der Vergleich nutzt die Originalwand als obere Ebene. Einzelne Tafeln können abweichen. Die Fotos dienen nicht als Nachweis aktueller Partnerschaften. Die fünf Anwendungen sind mit Imagegen erstellte Entwürfe. Der Ball stammt aus dem bisherigen Leonardo-Bestand.
+* halle-bestand.webp ist das bereitgestellte Foto 04. halle-plan.webp ist eine KI-Studie auf dieser Basis. Der Vergleich nutzt die Originalwand als obere Ebene. Einzelne Tafeln können abweichen. Die Fotos dienen nicht als Nachweis aktueller Partnerschaften. Die vier Anwendungen sind mit Imagegen erstellte Entwürfe. Das neue Einstiegsmotiv spielball.webp ist eine KI-Nahaufnahme auf Grundlage der Hallenstudie und der Hausecke.
 * Tests mit Chrome bei 320, 390, 768, 1024 und 1280 px. Prüfen: Menü, beide Hallenansichten, Regeln, Countdown und Zurücksetzen, Linkziele, Bildladefehler, horizontale Überläufe. Screenshots lokal außerhalb des Repos.
 
 ## To-dos
@@ -38,7 +42,7 @@ Gewählt ist die räumliche Hausecke B. Die beiden M teilen sich eine Kante. Ori
 - [x] Hallenmotiv und Umschalter anstelle der früher gewünschten Personenserie.
 - [x] Hausecke als SVG und PDF in Glut, Nacht, Schwarz und Weiß.
 - [x] Hochformat img/story-9x16.webp und Querformat img/masters-16x9.webp.
-- [x] Fünf Anwendungen als WebP: Story, Leinwand, Ticket, Geheimkarte, Leibchen.
+- [x] Vier Anwendungen als WebP: Story, Leinwand, Ticket, Leibchen. Die Geheimkarte entfällt auf Wunsch des Vereins.
 - [x] Open Graph mit 1200 × 630 und absoluter HTTPS-Adresse.
 - [ ] Optionaler kurzer Hero-Clip. Derzeit bewusst ruhiges Foto.
 - [ ] Vor verbindlichen Angeboten Hallenmaße, Bodenfreigabe, Ballfangnetze, aktuelle Tafeln, Zugänge und Kamerasicht vor Ort prüfen.
