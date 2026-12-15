@@ -259,6 +259,37 @@ nav:not(.solid){background:#101619}
 @media(max-width:800px){.partnerSpread{grid-template-columns:1fr}.pitchline h3{max-width:18ch}.partnerSpread .pitchline{gap:16px}.partnerSpread .btn{font-size:13px}}
 @media(max-width:580px){#look .gallery{grid-template-columns:1fr;gap:22px}#look .gallery figure:nth-child(even){margin:0}.matchday .court{object-position:76% 50%}}
 @media(prefers-reduced-motion:reduce){.place img,.place svg{transition:none}}
+.lens{position:relative;isolation:isolate}
+.comparison{position:absolute;inset:0;z-index:5;overflow:hidden}
+.comparison img{display:block;width:100%;height:100%;clip-path:inset(0 calc(100% - var(--at)) 0 0)}
+.comparison i{position:absolute;left:var(--at);top:0;bottom:0;width:3px;background:#fff;box-shadow:0 0 5px #0006;transform:translateX(-50%)}
+.comparison i:after{content:'↔';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;background:#ff6036;color:#11171b;width:46px;height:46px;border:2px solid #fff;border-radius:50%;font:700 24px Manrope}
+.comparison input{margin:0;position:absolute;inset:0;width:100%;height:100%;cursor:ew-resize;opacity:0;touch-action:pan-y}
+.comparison:focus-within{outline:3px solid white;outline-offset:-3px}
+.compare{display:block;font:800 14px Manrope;letter-spacing:-.03em;min-height:44px;margin:10px 0 0;padding:0 14px;background:#12191b;color:white;border-radius:3px}
+.compare[aria-pressed=true]{background:#ff6036;color:#12191b}
+#look .gallery figure img{aspect-ratio:4/3;width:100%;height:auto;object-fit:contain}
+#look .gallery button{aspect-ratio:4/3}
+#partner .reach{display:grid;grid-template-columns:1fr 1.1fr;gap:7vw;max-width:none;padding:6vw 0 2vw;border-top:1px solid #ffffff50}
+#partner .reach h3{font:400 clamp(50px,6.6vw,120px)/1.01 Anton;letter-spacing:-.025em;margin-bottom:24px;color:var(--paper)}
+.program article{border-top:1px solid #ffffff40;padding:20px 0;display:grid;grid-template-columns:30% 1fr;gap:12px}
+.program article b{color:var(--orange);font:400 clamp(19px,2.1vw,38px)/1 Anton;text-transform:uppercase}
+#partner .program p{margin:0}.rights a{border-bottom:1px solid var(--orange);font-weight:800}
+@media(max-width:900px){#partner .reach{grid-template-columns:1fr;gap:14px;padding-block:38px 8px}}
+@media(max-width:560px){.lens{margin-inline:calc(-1 * var(--pad))}.lens .scene{margin:0}.compare{font-size:13px;width:100%}}
+@media(max-height:700px){.matchday .opener{height:max(560px,100svh)}.matchday .baseline{bottom:4.2%}.pitchcopy{bottom:14%}.pitchcopy p{font-size:16px}.pitchcopy .actions{margin:0}.matchday h1{top:78px}.matchday .seal{width:min(20vw,108px)}}
+@media(max-height:620px) and (max-width:700px){.orbit .studio{height:100svh;min-height:490px}.studio .row{bottom:6%}.studio .sphere{width:36svh}.studio .word{font-size:min(19vw,12svh)}}
+@media(max-height:470px) and (min-width:701px){.orbit .studio{height:440px}.studio .tag{display:none}.studio .row{bottom:5%}.studio .row p{font-size:16px}}
+@media(max-width:700px) and (max-height:700px){.orbit{height:auto}.orbit .studio{position:relative;height:max(590px,100svh)}}
+@media(min-width:901px) and (max-height:820px){.transformer{top:80px}}
+.studio .row,.studio .tag{opacity:clamp(0,calc(1.2 - var(--approach,0)*1.3),1)}
+.studio .row small{color:#f3f0e5}
+#look .gallery figure img{animation:none}
+#look .gallery button:focus-visible,.place:focus-visible{outline:4px solid #ff6036;outline-offset:-5px}
+.compare:focus-visible{outline:3px solid #12191b;outline-offset:3px}
+@media(min-width:901px) and (max-height:720px){.hall .transformer{position:relative;top:auto}}
+@media(max-height:700px) and (max-width:700px){.orbit .studio{height:max(510px,100svh)}}
+@media(max-width:370px){.compare{font-size:12px;padding:0 10px}}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="mm" viewBox="0 0 160 121"><path fill="#ff6036" d="M0 90L0 30L21 25.27L41 54.77L61 16.27L80 12L80 120L62 113.25L62 48.05L41 82.78L20 57.5L20 97.5Z"/><path fill="#ce321b" d="M160 90L160 30L139 25.27L119 54.77L99 16.27L80 12L80 120L98 113.25L98 48.05L119 82.78L140 57.5L140 97.5Z"/></symbol></defs></svg>
@@ -281,9 +312,11 @@ nav:not(.solid){background:#101619}
 <div class="facts"><div class="wrap"><small>Spielmodus <br>im Entwurf</small>
 <div><b>5 : 5</b> <span>auf dem Feld</span></div><div><b>12 Min.</b> <span>je Partie</span></div><div><b>5 Sek.</b> <span>im Shootout</span></div><a href="#format" aria-label="Zum Spielmodus">↓</a></div></div>
 <section class="light" id="halle"><div class="wrap block">
-<div class="tag">01 / Der Aufbau</div><div class="intro"><h2>Aus der Halle<br>wird ein Platz.</h2><p>Vom grünen Geländer aus schaut ihr direkt auf den Mittelkreis. Wechselt zwischen dem Originalfoto, dem Kunstrasen und dem Licht fürs Finale. Spielort und Termin sind noch offen.</p></div>
+<div class="tag">01 / Der Aufbau</div><div class="intro"><h2>Aus der Halle<br>wird ein Platz.</h2><p>Vom grünen Geländer aus schaut ihr direkt auf den Mittelkreis. Öffnet den Vergleich und zieht die Trennlinie über das Bild. Aus den Matten wird ein Fußballfeld. Spielort und Termin sind noch offen.</p></div>
 <div class="hall"><figure class="transformer"><div class="tabs" role="group" aria-label="Hallenansicht"><button aria-pressed="false">Originalfoto</button><button aria-pressed="true">Kunstrasen</button><button aria-pressed="false">Finale</button></div>
-<div class="scene"><img src="img/halle-bestand.webp" alt="Weschnitztalhalle mit Kampfsportmatten" loading="lazy"><img class="plan" src="img/weschnitz-feld.webp" alt="Entwurf mit Kunstrasen, Bande und Fangnetz"><img class="wall" src="img/halle-bestand.webp" alt=""><img class="night" src="img/weschnitz-licht.webp" alt="Lichtkonzept für die Endrunde" hidden></div>
+<div class="lens"><div class="scene"><img src="img/halle-bestand.webp" alt="Weschnitztalhalle mit Kampfsportmatten" loading="lazy"><img class="plan" src="img/weschnitz-feld.webp" alt="Entwurf mit Kunstrasen, Bande und Fangnetz"><img class="wall" src="img/halle-bestand.webp" alt=""><img class="night" src="img/weschnitz-licht.webp" alt="Lichtkonzept für die Endrunde" hidden></div>
+<div class="comparison" hidden><img src="img/halle-bestand.webp" alt="Originalfoto links, Lichtentwurf rechts" loading="lazy"><i aria-hidden="true"></i><input aria-label="Anteil des Originalfotos" type="range" min="0" max="100" value="46"></div></div>
+<button type="button" class="compare" aria-pressed="false">↔　Vorher und nachher vergleichen</button>
 <figcaption aria-live="polite">Weschnitztalhalle · Originalfoto mit Spielfeldentwurf. Maße noch offen.</figcaption></figure>
 <div class="details"><article><small>01 / Aufbau</small><h3>Rasen bis zur Bande</h3><p>Auf den geschützten Hallenboden kommt ein mobiler Kunstrasen. Die Bande hält den Ball im Spiel. Hinter den Toren fangen Netze hohe Schüsse ab.</p></article>
 <article><small>02 / Anpfiff</small><h3>Freie Sicht von oben</h3><p>Die neue Bande bleibt unterhalb der vorhandenen Werbetafeln. Von der Tribüne aus sollen beide Tore und die Hallenanzeige sichtbar bleiben.</p></article>
@@ -305,7 +338,7 @@ nav:not(.solid){background:#101619}
 <details><summary>Die goldene Minute</summary><p>In der letzten Minute eines K.-o.-Spiels könnte jedes Tor doppelt zählen. Die Leinwand zeigt den Countdown, die Tribüne zählt mit.</p></details>
 <details><summary>Vom Einlauf bis zur Siegerehrung</summary><p>Nach der Gruppenphase stellen wir die Teams der Endrunde einzeln vor. Zum Finale rückt der Mittelkreis ins Licht. Dort wollen wir nach dem Abpfiff den Pokal überreichen.</p></details></div></section>
 <section class="light" id="look"><div class="wrap block"><div class="tag">03 / Der Auftritt</div>
-<div class="intro"><h2>Von der Story<br>auf die Leinwand.</h2><p>Die Einladung landet im Gruppenchat. Am Eingang gibt’s das Ticket. Und wenn das Spiel kippt, schaut die ganze Halle auf die Uhr.</p></div>
+<div class="intro"><h2>Vom Handy<br>in die Halle.</h2><p>Die Einladung landet im Gruppenchat. Am Eingang gibt’s das Ticket. Beim Shootout zählen alle mit. So könnten die ersten Masters aussehen.</p></div>
 <div class="gallery"><figure><img loading="lazy" width="800" height="600" src="img/weschnitz-story.webp" alt="Story auf dem Handy mit dem Masters-Zeichen"><figcaption>01 / Story auf dem Handy</figcaption></figure><figure><img loading="lazy" width="800" height="600" src="img/weschnitz-anzeige.webp" alt="Leinwandentwurf mit dem Masters-Zeichen"><figcaption>02 / Leinwandentwurf</figcaption></figure><figure><img loading="lazy" width="800" height="600" src="img/weschnitz-ticket.webp" alt="Eintrittskarte mit dem Masters-Zeichen"><figcaption>03 / Eintrittskarte</figcaption></figure><figure><img loading="lazy" width="800" height="600" src="img/leibchen.webp" alt="Trainingsleibchen mit dem Masters-Zeichen"><figcaption>04 / Trainingsleibchen</figcaption></figure></div><p style="margin-top:24px"><small>Gestaltungsentwürfe · Hallenbilder auf Basis der Originalaufnahme aus Mörlenbach</small></p></div></section>
 <section id="partner"><div class="wrap block"><div class="tag">04 / Partner werden</div>
 <div class="intro"><h2>Euer Name.<br>Unsere Bande.</h2><p>Ein Transporter für die Banden, eine Leinwand fürs Shootout oder ein Preis für die Fans. Was könnt ihr aus eurem Betrieb mitbringen?</p></div>
@@ -314,7 +347,9 @@ nav:not(.solid){background:#101619}
 <article><span class="count">01 / Aufbau</span><h3>Die Bande</h3><p>Ihr helft bei Miete, Transport oder Aufbau. Vor einer Zusage zeigen wir euch an einer Musterfläche, wie euer Name von der Tribüne und aus der Kameraposition wirkt.</p><a href="mailto:fussball@sv-moerlenbach.de?subject=Masters%20%7C%20Bande">Über die Bande sprechen ↗</a></article>
 <article><span class="count">02 / Technik</span><h3>Der Countdown</h3><p>Ihr stellt eine Leinwand oder unterstützt die Regie. Beim Testlauf zeigen wir euch, wie euer Zeichen zum Start des Shootouts neben der Uhr erscheinen könnte.</p><a href="mailto:fussball@sv-moerlenbach.de?subject=Masters%20%7C%20Countdown">Technik anbieten ↗</a></article>
 <article><span class="count">03 / Tribüne</span><h3>Der Fanblockpreis</h3><p>Ihr stiftet einen Preis für die kreativste und fairste Fangruppe. Unser Vorschlag: Eine Jury wählt den Fanblock aus und ihr überreicht den Preis vor dem Finale.</p><a href="mailto:fussball@sv-moerlenbach.de?subject=Masters%20%7C%20Fanblockpreis">Preis beisteuern ↗</a></article>
-</div><div class="reach"><h3>Was bleibt, wenn das Licht ausgeht?</h3><p>Vor dem Turnier möchten wir die Teams in kurzen Videos vorstellen. Am Spieltag sollen Leinwand und Stream dieselben Spielstände zeigen. Für den Rückblick planen wir kurze Clips der entscheidenden Szenen.</p><p>Für eure Aktion legen wir vorher fest, welche Bilder wir aufnehmen dürfen. Welche Aufnahmen und Abrufzahlen wir danach mit euch teilen können, klären wir gemeinsam.</p></div><p>Auch über eine Namenspartnerschaft sprechen wir gern. Leistungen und Kosten stimmen wir persönlich mit euch ab.</p></div></section>
+</div><div class="reach"><div><h3>Das Spiel<br>geht weiter.</h3><p>Für die Übertragung prüfen wir YouTube und Twitch. Welche Aufnahmen wir verwenden dürfen, klären wir vor dem Turnier.</p></div>
+<div class="program"><article><b>Davor</b><p>Die Teams stellen sich in kurzen Videos vor.</p></article><article><b>Am Abend</b><p>Wer von zu Hause zusieht, soll dieselbe Uhr herunterzählen wie die Fans auf der Tribüne.</p></article><article><b>Danach</b><p>Aus dem entscheidenden Duell wird ein Clip für die Vereinskanäle.</p></article></div></div>
+<p class="rights">Ihr möchtet dem Turnier euren Namen geben? <a href="mailto:fussball@sv-moerlenbach.de?subject=Masters%20%7C%20Namenspartnerschaft">Über eine Namenspartnerschaft sprechen ↗</a></p></div></section>
 <section class="contact" id="kontakt"><div class="wrap block">
 <div class="intro"><div><small>05 / Mithelfen</small><h2>Diese Halle<br>braucht dich.</h2></div><p>Wenn der erste Ball an die Bande knallt, kannst du sagen: „Die hab ich mit aufgebaut.“ Such dir aus, wo du dabei sein willst.</p></div>
 <div class="crew">
@@ -382,7 +417,18 @@ menu.onclick=()=>toggle(!links.classList.contains('open'));
 document.querySelector('nav').addEventListener('click',e=>{if(e.target.closest('a'))toggle(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);menu.focus()}});
 const scene=document.querySelector('.scene'),buttons=document.querySelectorAll('.tabs button'),caption=document.querySelector('.hall figcaption'),note=caption.textContent;
+const compare=document.querySelector('.compare'),comparison=document.querySelector('.comparison'),slider=comparison.querySelector('input');
+function compareState(active){
+ comparison.hidden=!active;compare.setAttribute('aria-pressed',String(active));
+ compare.textContent=active?'×　Vergleich schließen':'↔　Vorher und nachher vergleichen';
+}
+function splitView(){
+ comparison.style.setProperty('--at',slider.value+'%');
+ slider.setAttribute('aria-valuetext',slider.value+' Prozent Originalfoto, '+(100-slider.value)+' Prozent Finallicht')
+}
+slider.oninput=splitView;splitView();
 buttons.forEach((button,i)=>button.onclick=()=>{
+ compareState(false);
  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
  scene.querySelector('.night').hidden=i!==2;
  scene.classList.toggle('before',!i);scene.firstElementChild.setAttribute('aria-hidden',String(!!i));
@@ -400,7 +446,7 @@ clock.onclick=()=>{
   const digit=String(Math.ceil(left/1000)).padStart(2,'0');
   if(digit!==digits.textContent){digits.textContent=digit;if(!quiet.matches)digits.animate([{transform:'scale(1.09)'},{transform:'scale(1)'}],{duration:245})}
   ring.style.strokeDashoffset=100-(quiet.matches?Math.ceil(left/1000)*20:left/50);
-  bar.style.transform='scaleX('+(matchMedia('(prefers-reduced-motion: reduce)').matches?Math.ceil(left/1000)/5:left/5000)+')';
+  bar.style.transform='scaleX('+(quiet.matches?Math.ceil(left/1000)/5:left/5000)+')';
   timer=left?requestAnimationFrame(frame):0;
   if(!left)clock.textContent='Noch einmal ▶';
  }
@@ -455,10 +501,10 @@ function move(el,frames,duration,delay=0){
 }
 const led=document.querySelector('.led');
 function fitLight(){
- const w=court.clientWidth,h=court.clientHeight;
+ const w=court.clientWidth,h=court.clientHeight;if(!w||!h)return;
  const scale=Math.max(w/720,h/541);
- const x=innerWidth<=680?.85:.55;
- led.setAttribute('viewBox',[(720-w/scale)*x,(541-h/scale)*.52,w/scale,h/scale].join(' '));
+ const x=innerWidth<=580?.76:.55;
+ led.setAttribute('viewBox',[(720-w/scale)*x,(541-h/scale)*.50,w/scale,h/scale].join(' '));
 }
 new ResizeObserver(fitLight).observe(court);fitLight();addEventListener('resize',fitLight);
 function stopCover(){cover.style.display='none'}
@@ -475,6 +521,14 @@ if(!quiet.matches&&court.animate&&!location.hash&&scrollY<5){
 }
 const blocks=[...document.querySelectorAll('.details article')],anchors=[...document.querySelectorAll('.links a')],sections=anchors.map(a=>document.querySelector(a.hash));
 let manual=false,lastIndex=1,pending=false,prior;
+compare.onclick=()=>{
+ if(!comparison.hidden){buttons[2].click();return}
+ manual=true;prior?.cancel();scene.querySelectorAll(':scope > div,:scope > .sweep').forEach(n=>n.remove());
+ buttons[2].click();lastIndex=2;compareState(true);slider.value=46;splitView();
+ caption.textContent='Links die Weschnitztalhalle im Original, rechts der Entwurf fürs Finale.';
+ slider.focus({preventScroll:true})
+};
+slider.onkeydown=e=>{if(e.key==='Escape'){compare.click();compare.focus({preventScroll:true})}};
 function switchScene(i){
  if(lastIndex===i)return;
  prior?.cancel();
@@ -566,22 +620,48 @@ if('IntersectionObserver' in window){
 }
 /* Orbit around the vertical axis of the textured sphere. Only repaint on a changed scroll angle. */
 const stage=document.querySelector('.orbit'),canvas=stage.querySelector('canvas'),face=canvas.getContext('2d',{alpha:true});
-const surface=new Image();surface.src='img/masters-panels.webp';
-let ballRender=null;
+const surface=new Image(),relief=new Image();
+let ballRender=null,stageProgress=-1,stageRenderer;
+function renderSize(){
+ return Math.min(innerWidth<700?480:720,Math.max(320,Math.round(canvas.clientWidth*Math.min(devicePixelRatio,1.5))));
+}
+let rebuild;
+new ResizeObserver(()=>{
+ clearTimeout(rebuild);
+ if(ballRender && Math.abs(canvas.width-renderSize())>64)rebuild=setTimeout(prepareBall,200);
+}).observe(canvas);
 function prepareBall(){
  if(!face||!surface.naturalWidth)return;
  const W=surface.naturalWidth,H=surface.naturalHeight,tex=document.createElement('canvas');
  tex.width=W;tex.height=H;
  const t=tex.getContext('2d',{willReadFrequently:true});t.drawImage(surface,0,0);
- const src=t.getImageData(0,0,W,H).data,N=canvas.width=canvas.height=innerWidth<700?480:720;
+ const src=t.getImageData(0,0,W,H).data,N=canvas.width=canvas.height=renderSize();
+ // Precompute the seam slopes once in texture space. The light stays in the hall as panels rotate.
+ const slope=new Int8Array(W*H*2);
+ if(relief.naturalWidth){
+  t.drawImage(relief,0,0,W,H);
+  const height=t.getImageData(0,0,W,H).data;
+  for(let j=1;j<H-1;j++){
+   const latitude=Math.max(.15,Math.sin(j*Math.PI/H));
+   for(let i=0;i<W;i++){
+    const k=j*W+i;
+    slope[k*2]=Math.max(-120,Math.min(120,(height[(j*W+(i+1)%W)*4]-height[(j*W+(i+W-1)%W)*4])*.66/latitude));
+    slope[k*2+1]=(height[(k+W)*4]-height[(k-W)*4])*.60;
+   }
+  }
+ }
+ tex.width=tex.height=1;
  const dest=face.createImageData(N,N),rgba=dest.data,idx=new Int32Array(N*N),shade=new Uint16Array(N*N),shine=new Uint8Array(N*N),rim=new Uint8Array(N*N);
- const ranges=[];
+ const ranges=[],east=new Int8Array(N*N),south=new Int8Array(N*N);
  for(let j=0;j<N;j++){
   const y=1-(2*j+1)/N,lim=Math.sqrt(1-y*y),start=Math.ceil((1-lim)*N/2-.5),end=N-start;
   ranges.push([j*N+start,j*N+end]);
   const v=Math.floor(H*(.5-Math.asin(y)/Math.PI))*W;
   for(let i=start;i<end;i++){
    const k=j*N+i,x=(2*i+1)/N-1,z=Math.sqrt(Math.max(0,1-x*x-y*y));
+   const radius=Math.max(.001,Math.hypot(x,z));
+   east[k]=64*(.47*z+.52*x)/radius;
+   south[k]=64*(.66*radius+(.52*z-.47*x)*y/radius);
    idx[k]=v+Math.floor(W*(1+Math.atan2(x,z)/(2*Math.PI)))%W;
    shade[k]=Math.round(256*(.22+.68*Math.max(0,.18-.47*x+.66*y+.52*z)+.115*Math.max(0,-y)));
    shine[k]=Math.min(190,18*Math.pow(Math.max(0,-.34*x+.51*y+.79*z),14)+30*Math.pow(1-z,3)*Math.max(0,y+.32));
@@ -594,7 +674,7 @@ function prepareBall(){
   const off=Math.round((angle+2)*W)%W;
   if(off===last)return;last=off;
   for(let [a,b] of ranges)for(let k=a;k<b;k++){
-   let base=idx[k],u=base%W+off,s=(base+off-(u>=W?W:0))*4,d=k*4,l=shade[k],h=shine[k],edge=rim[k];
+   let base=idx[k],u=base%W+off,s=(base+off-(u>=W?W:0))*4,d=k*4,l=shade[k]+((east[k]*slope[s>>1]+south[k]*slope[(s>>1)+1])>>6),h=shine[k],edge=rim[k];
    rgba[d]=(src[s]*l>>8)+h+edge;rgba[d+1]=(src[s+1]*l>>8)+h+edge*.32;rgba[d+2]=(src[s+2]*l>>8)+h+edge*.13;
   }
   face.putImageData(dest,0,0)
@@ -604,17 +684,18 @@ function prepareBall(){
 function orbitFrame(){
  const rect=stage.getBoundingClientRect();
  if(rect.top>innerHeight||rect.bottom<0)return;
- const progress=(quiet.matches||innerHeight<=470) ? 1 : Math.max(0,Math.min(1,-rect.top/Math.max(1,rect.height-innerHeight)));
+ const progress=(quiet.matches||innerHeight<=470||rect.height<=innerHeight+1||stage.clientHeight===stage.firstElementChild.clientHeight) ? 1 : Math.max(0,Math.min(1,-rect.top/Math.max(1,rect.height-innerHeight)));
+ if(stageProgress===progress && stageRenderer===ballRender)return;stageProgress=progress;stageRenderer=ballRender;
  const spin=.5-.5*Math.cos(Math.PI*progress);
  stage.style.setProperty('--spin',spin);
  stage.style.setProperty('--approach', Math.pow(1-spin,3));
  stage.style.setProperty('--exit', Math.max(0,(spin-.65)/.35));
- stage.style.setProperty('--roll',(spin*78-39)+'deg');
+ stage.style.setProperty('--roll',(spin*52-52)+'deg');
  stage.style.setProperty('--grow',String(.76+Math.sin(progress*Math.PI)*.28));
  stage.style.setProperty('--draw',1-progress);
  stage.style.setProperty('--open',Math.min(1,Math.max(0,(progress-.55)*2.25)));
  if(ballRender)ballRender(.09+spin*1.248);
 }
-const wakeBall=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){wakeBall.disconnect();surface.decode().then(prepareBall).catch(()=>{})}},{rootMargin:'700px'});
+const wakeBall=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){wakeBall.disconnect();surface.src='img/masters-panels.webp';relief.src='img/naht.webp';Promise.all([surface.decode(),relief.decode().catch(()=>{})]).then(prepareBall).catch(()=>{})}},{rootMargin:'700px'});
 wakeBall.observe(stage);orbitFrame();
 </script></body></html>

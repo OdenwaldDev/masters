@@ -104,3 +104,11 @@ GitHub Pages veröffentlicht main direkt unter https://masters.kaderwerk.pro/. D
 - [x] GSAP 3.15.1 und Fitty 2.4.2 in index.html eingebettet. Lizenzhinweise im Skript erhalten. Keine CDN-Anfragen. Kein Scroll-Ersatz. Das lokale Labor enthält weitere optionale Werkzeuge, die nicht Teil der ausgelieferten Seite sind.
 - [x] Chrome bei 320, 390, 768, 1024 und 1280 px in beiden Bewegungseinstellungen. Plakat zusätzlich bei 1920 px. Bandenprobe bei 390 und 1280 px auf Folie 3 geprüft.
 - [ ] Physisches iPhone und externe Rückmeldungen offen.
+
+## 15.12.2026 | Visuelle Prüfrunden und Interaktion
+
+- [x] Sichtprüfung vor und nach den Änderungen. Die Galerie zeigt die vollständigen 4:3-Entwürfe. Der Partnerbereich ordnet die geplanten Beiträge zeitlich. Kurze Displays behalten die Ballbeschriftung im Bild.
+- [x] Direkter Vergleich von Originalaufnahme und Lichtkonzept mit Maus, Touch-Emulation, Pfeiltasten, Pos1, Ende und Escape. Ein Klick auf eine Hallenansicht beendet den Vergleich.
+- [x] Nahtrelief ergänzt und doppelte Berechnung bei unveränderter Position vermieden. Bei Größenwechseln wird die Auflösung angepasst. Vor- und Rücklauf bei 390 und 1280 px auf identische Drehposition geprüft.
+- [x] Browserprüfungen in fünf Breiten mit und ohne reduzierte Bewegung. Größenwechsel von 320 x 568 über Querformat bis 1920 x 1080.
+- [ ] Physisches Smartphone, Vor-Ort-Abgleich der Halle und Rückmeldungen von Gästen bleiben externe Prüfungen. Die Balloberfläche ist ein digitaler Entwurf.
