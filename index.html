@@ -509,7 +509,7 @@ function sizePoster(){
  photo.style.top=(cut*100)+'%';photo.style.clipPath='inset(0% 3.2% 3%)';
  if(!window.gsap)return;
  sequence=gsap.timeline({paused:true,defaults:{ease:'power2.inOut',duration:1}})
- .to('.matchday .mast h1',{yPercent:-96,rotation:-1},0)
+ .to('.matchday .mast h1',{yPercent:-96,rotation:-1,opacity:0},0)
  .to(photo,{top:'0%',clipPath:'inset(0% 0% 0%)'},0)
  .to(badge,{rotation:158,xPercent:125,yPercent:-120,opacity:0},0)
  .fromTo('.matchday .signature',{opacity:0,scale:.72},{opacity:1,scale:1,duration:.44},.56);
