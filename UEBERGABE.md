@@ -14,66 +14,35 @@ Die Mörlenbach Masters (Kurzform MM, erste Ausgabe MM27) sind ein neues Hallent
 
 ```
 index.html   die ganze Seite: HTML, CSS und ein kleines Skript, keine Bibliotheken
-img/         Moodbilder als WebP (mit Leonardo erzeugt, keine echten Fotos)
+img/         WebP, Vektorzeichen, PDF, lokale Schrift und Lizenz
 CNAME        masters.kaderwerk.pro
 UEBERGABE.md diese Datei
 ```
 
-Abschnitte der Seite in dieser Reihenfolge: Hero, Idee (mit Zahlen), Format (Gamechanger-Karten), Der Abend (Ablauf), Look (Logo, Farben, Schrift, Entwürfe), Reichweite, Partner (mit Kontakt). Die Gamechanger, die Farben, der Ablauf und die Phasen stehen als Listen im Skript am Ende (`GC`, `SW`, `TL`, `PH`).
+Die Seite führt von der Tribüne über den Hallenvergleich und das Shootout zum Auftritt, den Partnerideen und dem Kontakt. Das Skript steuert das Mobilmenü, den Vergleich und eine lokale Fünf-Sekunden-Demo. Keine Datenerfassung und kein Mailversand. Links öffnen das eigene Mailprogramm.
 
-## Regeln (gelten immer)
+## Gestaltungsstand 15.12.2026
 
-- Immer „Partner“, nie „Sponsor“.
-- Keine Gedankenstriche (– oder —) in Texten, auch nicht bei Zahlenspannen: „6 bis 13 €“.
-- Keine echten Spielernamen, keine Fotos von Kindern ohne Einwilligung der Eltern.
-- Kontakt nach außen nur `fussball@sv-moerlenbach.de`. Nie die Telefonnummer der Geschäftsstelle.
-- **Keine Bilder aus Canva.** Bilder entstehen mit Leonardo (bestes Fotomodell) oder sind echte Fotos.
-- Nichts erfinden: Datum, Halle, Preise und Teams sind noch offen und bleiben auf der Seite offen, bis sie feststehen.
-- Zahlen nur mit Quelle. Die drei Zahlen im Abschnitt Idee stammen aus dem HHL Football Fact Sheet „Indoor Ligen“, Februar 2026.
+Gewählt ist die räumliche Hausecke B. Die beiden M teilen sich eine Kante. Originalpfade im Symbol #mm sowie in img/mm-glut.svg. Nicht mit älteren Logoentwürfen mischen. Glut #FF6036, Schatten #CE321B, Nacht #101920 und Papier #F6F2E9. Anton wird lokal mit Lizenz ausgeliefert. Die Wortmarke ist in Pfade umgewandelt.
 
-## Look
-
-| Rolle | Farbe | Hex |
-| --- | --- | --- |
-| Grund | Hallennacht | #07080B |
-| Signal | Vereinsorange | #FF8731 |
-| Licht | Sportblau | #2F8BEF |
-| Schrift | Kreide | #F6F6F2 |
-| Akzent, sparsam | Flutlicht-Lime | #D7FF3A |
-
-Schriften (Google Fonts): Anton für Headlines in Großbuchstaben, Barlow Condensed für Zeilen und Namen, Barlow für Text, JetBrains Mono für Zeiten und Spielcodes (`MM27 · GR A · SPIEL 04`).
-
-Zeichen: zwei M, die sich wie zwei Tore gegenüberstehen, getrennt von einer blauen Mittellinie. Es steht als SVG-Symbol `#mm` in `index.html`. Eine finale Vektorfassung fehlt noch.
-
-Bildsprache: dunkle Halle, harte Lichtkanten in Orange und Blau, Nebel, Körnung, Kampagnenfoto statt Stockfoto.
-
-## Bilder in img/
-
-Alle mit Leonardo (Phoenix 1.0, Alchemy, Stil Cinematic) erzeugt, ohne Menschen, Schrift und Marken. Die Prompts als Vorlage für weitere Bilder:
-
-| Datei | Prompt (gekürzt) |
-| --- | --- |
-| mm-arena | small German sports hall as premium night arena, black turf, orange LED boards left, blue right, haze, light beams |
-| mm-tunnel | empty player tunnel to a lit indoor pitch, orange LED strips on the walls, black tiles, low angle |
-| mm-ball | futsal ball on the centre spot, orange rim light left, blue right, black background, macro |
-| mm-pokal | chrome and matte black trophy on black stone, hard spotlight, orange and blue reflections, smoke |
-| mm-bande | low angle close-up of turf and a board with orange LED strip, blue bokeh |
-| mm-schuhe | black indoor shoes on a wooden locker bench, spotlight, orange side light |
-| mm-halle | packed dark sports hall from the stands, glowing pitch, LED boards |
-| mm-konfetti | orange and blue confetti in white light beams, dark arena |
-
-Hinweis: Im Tunnelbild hängt ein kleines „EXIT“-Schild. Bei Bedarf neu rechnen.
+* Partner als einheitliche Bezeichnung, keine Gedankenstriche, keine Telefonnummern. Kontakt ausschließlich fussball@sv-moerlenbach.de.
+* Zahlen nur mit Beleg. Spielzeit und Regeln sind Ideen. Keine Zusagen zu Reichweite, Spielstätte, Preisen, Mannschaften oder Terminen.
+* Keine Canva-Bilder. Keine echten Spielernamen oder erkennbaren Kinder. Der Fokus liegt auf der Halle und dem Aufbau. Die frühere Personenserie wurde verworfen.
+* halle-bestand.webp ist das bereitgestellte Foto 04. halle-plan.webp ist eine KI-Studie auf dieser Basis. Der Vergleich nutzt die Originalwand als obere Ebene. Einzelne Tafeln können abweichen. Die Fotos dienen nicht als Nachweis aktueller Partnerschaften. Die fünf Anwendungen sind mit Imagegen erstellte Entwürfe. Der Ball stammt aus dem bisherigen Leonardo-Bestand.
+* Tests mit Chrome bei 320, 390, 768, 1024 und 1280 px. Prüfen: Menü, beide Hallenansichten, Regeln, Countdown und Zurücksetzen, Linkziele, Bildladefehler, horizontale Überläufe. Screenshots lokal außerhalb des Repos.
 
 ## To-dos
 
-**Für die Seite (Grafik und Inhalt)**
+**Für die Seite**
 
-- [ ] Zweite Bildrunde mit Menschen: Spieler im Licht beim Einlauf, Jubel, Torwart im Shootout, Zuschauer. Modell: das beste Fotomodell bei Leonardo (zum Beispiel Lucid Realism), hyperrealistisch, Look einer Profi-Kampagne.
-- [ ] Logo final als Vektor (SVG und PDF), mit Varianten hell, dunkel, einfarbig.
-- [ ] Key Visual im Hochformat (Story 9:16) und Querformat (16:9) für Ankündigung.
-- [ ] Mockups echt aussehen lassen: Leibchen, Ticket, Leinwand, Story als Bilder statt Zeichnung.
-- [ ] Open-Graph-Bild 1200 × 630 für Link-Vorschauen (`og:image` mit voller Adresse).
-- [ ] Kurzer Clip (10 bis 15 Sekunden) für den Hero: Licht geht an, LED läuft die Bande entlang.
+- [x] Hallenmotiv und Umschalter anstelle der früher gewünschten Personenserie.
+- [x] Hausecke als SVG und PDF in Glut, Nacht, Schwarz und Weiß.
+- [x] Hochformat img/story-9x16.webp und Querformat img/masters-16x9.webp.
+- [x] Fünf Anwendungen als WebP: Story, Leinwand, Ticket, Geheimkarte, Leibchen.
+- [x] Open Graph mit 1200 × 630 und absoluter HTTPS-Adresse.
+- [ ] Optionaler kurzer Hero-Clip. Derzeit bewusst ruhiges Foto.
+- [ ] Vor verbindlichen Angeboten Hallenmaße, Bodenfreigabe, Ballfangnetze, aktuelle Tafeln, Zugänge und Kamerasicht vor Ort prüfen.
+- [ ] Vor Produktion Mockups durch Druckdaten mit originalen Vektorpfaden ersetzen. Bildrechte und Streamrechte für die Veranstaltung klären.
 
 **Für den Inhalt (Entscheidungen der Ideengruppe, erst dann auf die Seite)**
 
@@ -93,4 +62,4 @@ Hinweis: Im Tunnelbild hängt ein kleines „EXIT“-Schild. Bei Bedarf neu rech
 
 ## Veröffentlichen
 
-Jeder Commit auf `main` geht über GitHub Pages direkt live. Für `masters.kaderwerk.pro` braucht es einmal einen DNS-Eintrag bei STRATO: Subdomain `masters`, CNAME auf `odenwalddev.github.io` (wie bei `partner.kaderwerk.pro`). Danach in GitHub unter Settings, Pages „Enforce HTTPS“ einschalten.
+GitHub Pages veröffentlicht main direkt unter https://masters.kaderwerk.pro/. DNS und HTTPS sind eingerichtet. Beim nächsten Update nach dem Push Live-Inhalt, Menü, Medien und Linkvorschau prüfen.
