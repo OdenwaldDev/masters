@@ -13,3 +13,7 @@ Zuerst UEBERGABE.md lesen. Freigegebenes Zeichen bleibt die Hausecke B. Für neu
 ## Übergabe je Runde
 
 Jede Rolle liefert Befund, konkrete Änderung und beobachtbaren Test. Nur die Integrationsrolle ändert index.html. Ergebnisse mit Datum, offenen Nachweisen und Prüfstand in UEBERGABE.md festhalten. Interne Sichtprüfungen sind keine Befragung von Publikum oder Betrieben. Für künftige Präsentationen nachfragen, welchen Moment sich Gäste merken und was sie konkret beitragen möchten.
+
+## Verbindliche Bildregel für alle künftigen Arbeiten
+
+Jedes Motiv mit Spielfeld, Halle oder Tribüne muss auf einer echten Aufnahme der Weschnitztalhalle Mörlenbach basieren. Das gilt auch für Vorschaubilder, Fallbacks, Mobilansichten, PDF, Storys, Tickets, Leinwand und Partnerproben. Kein generischer Hallenhintergrund. Keine nachgebaute Architektur. Die Referenz img/halle-bestand.webp ist Alberts Originalaufnahme von der Tribüne. Fenster, Holzträger, Werbetafeln, Anzeigetafel, Geometrie und Geländer erhalten. Nur die geplanten Einbauten und Licht als Entwurf visualisieren. Fehlt eine passende Perspektive, vorhandene Perspektive nutzen oder auf den Hintergrund verzichten. Vor jedem Release die Ausgabe mit dem Foto abgleichen. Historische Bilder im img-Verzeichnis sind keine Freigabe zur Wiederverwendung.

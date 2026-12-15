@@ -91,3 +91,9 @@ GitHub Pages veröffentlicht main direkt unter https://masters.kaderwerk.pro/. D
 - [x] Hallenmotiv und Ballstudie verbunden. Dunkle Umrandungen und Glanz reduziert, ein MM im Schlussbild. Übergänge zu Shootout, Galerie und Kontakt per CSS. Bei reduzierter Bewegung steht das Motiv still.
 - [x] Lokaler Chrome-Test bei 320, 390, 768, 1024 und 1280 Pixeln mit beiden Bewegungseinstellungen. Vor- und Rücklauf der Kugel bei 390 und 1280 geprüft.
 - [ ] Echte Geräte und Rückmeldung aus der Partnerpräsentation stehen aus. Die Kugel ist ein gerenderter Entwurf. Die Naht ist in die Textur gezeichnet.
+
+## 15.12.2026 | Weschnitztalhalle als verbindliche Bildgrundlage
+
+- [x] Ausgangsbild halle-bestand.webp, Nutzerfoto 124365e2 von der Tribüne. Für weschnitz-feld und weschnitz-licht werden Spielfläche und Banden aus den bisherigen Konzepten über die Aufnahme gelegt. Halle und Bestandstafeln bleiben aus dem Original. Die Spielfläche ist eine Visualisierung, keine Aufnahme eines aufgebauten Platzes.
+- [x] Shootout, Bandenprobe, Leinwandgrafik, Handy und Ticket auf dieselbe Perspektive umgestellt. Ball-Fallback zeigt nur das MM. Linkvorschau und sechs PDF-Seiten neu ausgegeben.
+- [ ] Neue Blickwinkel erst mit weiteren Originalaufnahmen. Vor Ort Maße, Sichtachsen, Netzpositionen und aktuelle Belegung der Tafeln prüfen. Für künftige Motive gilt AGENTS.md.
