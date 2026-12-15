@@ -71,11 +71,29 @@ dialog{background:var(--ink);color:white;border:none;width:min(94vw,940px);paddi
 @media(max-width:900px){.split{grid-template-columns:1fr}.showcase{grid-template-columns:1fr;gap:32px;padding-block:42px}.key img{aspect-ratio:1.72}.headline p{max-width:48ch}.facts .wrap>div{flex-direction:column;align-items:flex-start;gap:4px}h1{font-size:14vw;margin:22px 0}.gallery{grid-template-columns:repeat(2,1fr)}.arena{min-height:370px}.actions{margin-top:22px}}
 @media(max-width:560px){.facts a{display:none}.facts .wrap{flex-wrap:wrap}.facts small{width:100%;font-size:10px;margin-bottom:6px}.facts small br{display:none}.facts span{font-size:12px}.facts .wrap{padding-block:19px;gap:5px}.actions{font-size:13px;gap:16px}.actions .btn{font-size:11px;padding:12px;gap:7px}.tag{letter-spacing:.025em}.headline p{font-size:16px}.showcase{padding-block:34px 26px;gap:30px}h1{font-size:15.5vw}.key img{aspect-ratio:1.54}.key figcaption{font-size:8px;left:8px;bottom:8px}.gallery figcaption{font-size:11px}.gallery img{aspect-ratio:1.1}.gallery button:after{font-size:16px;padding:5px 8px}.key:before{inset:-6px -6px 24% 58%}}
 @media(max-width:370px){.actions{flex-wrap:wrap}.facts b{font-size:25px}.facts span{font-size:11px}}
+
+.links .launch{font:inherit;text-transform:uppercase;letter-spacing:inherit;text-align:left;color:var(--orange);padding-block:12px}
+.pitchline{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-bottom:36px}.pitchline a{border-bottom:1px solid var(--orange)}
+#deck{width:100%;max-width:none;height:100dvh;max-height:none;margin:0;color:var(--paper);background:#101920}
+#deck[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#deck .row{padding:10px 4vw;border-bottom:var(--edge)}#deck .row:last-child{border-top:var(--edge);border-bottom:0}
+#deck .row img{height:34px;width:auto}#deck .row button{background:#ffffff0d;font-size:22px}#deck .row button:disabled{opacity:.35;cursor:default}
+#deck .row .advance{background:var(--orange);color:var(--ink);font-size:16px;font-weight:bold;padding-inline:20px}
+#slides{overflow:auto;overscroll-behavior:contain}
+.frame{display:grid;min-height:100%;grid-template-columns:1fr 1.24fr;gap:4vw;align-items:center;padding:3vw 4vw}
+.frame[hidden]{display:none}.frame h2{font-size:min(6.1vw,11vh);margin:22px 0}.frame p{font-size:clamp(16px,1.52vw,28px);color:#e4e6e7}
+.frame figure{position:relative}.frame figure img{width:100%;height:auto;max-height:none}.frame figure svg{position:absolute;inset:0;width:100%;height:100%}
+.frame figcaption{color:#bdc3c6;font-size:11px}.frame .visual{position:relative}
+.frame a{display:inline-block;color:var(--orange);margin-top:20px;font-weight:bold;font-size:clamp(16px,2vw,32px)}
+.frame label{display:block;font-size:14px;margin-top:24px}.frame input{display:block;width:100%;max-width:380px;color:white;background:#0b1118;border:1px solid #77808a;padding:12px;font:inherit;font-size:16px;margin-top:6px;border-radius:0}
+#deck .row .position{font:700 13px monospace}#deck .row small{color:#c8ccce}
+@media(max-width:900px){.frame{grid-template-columns:1fr;align-content:center;gap:22px;padding:24px 5vw}.frame h2{font-size:clamp(35px,8.5vw,55px);margin:14px 0}.frame figure{max-width:560px;margin:auto;width:100%}#deck .row small{display:none}.frame label{margin-top:12px}}
+@media(max-height:550px) and (orientation:landscape){.frame{grid-template-columns:1fr 1fr;padding:20px 4vw}.frame h2{font-size:5vw}.frame p{font-size:14px}}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="mm" viewBox="0 0 160 121"><path fill="#ff6036" d="M0 90L0 30L21 25.27L41 54.77L61 16.27L80 12L80 120L62 113.25L62 48.05L41 82.78L20 57.5L20 97.5Z"/><path fill="#ce321b" d="M160 90L160 30L139 25.27L119 54.77L99 16.27L80 12L80 120L98 113.25L98 48.05L119 82.78L140 57.5L140 97.5Z"/></symbol></defs></svg>
 <nav aria-label="Hauptmenü"><div class="wrap nav"><a href="#start"><img src="img/wortmarke-glut.svg" alt="Mörlenbach Masters"></a>
-<div class="links" id="links"><a href="#halle">Halle</a><a href="#format">Spielidee</a><a href="#look">Galerie</a><a href="#partner">Partner</a></div>
+<div class="links" id="links"><a href="#halle">Halle</a><a href="#format">Spielidee</a><a href="#look">Galerie</a><a href="#partner">Partner</a><button class="launch" type="button">Präsentation ▷</button></div>
 <a class="btn" href="#kontakt">Kontakt</a><button type="button" class="menu" aria-controls="links" aria-expanded="false">Menü</button></div></nav>
 <main id="start">
 <header class="opener"><div class="wrap showcase">
@@ -109,6 +127,7 @@ dialog{background:var(--ink);color:white;border:none;width:min(94vw,940px);paddi
 <div class="gallery"><figure><img loading="lazy" width="800" height="600" src="img/story.webp" alt="Story auf dem Handy mit dem Masters-Zeichen"><figcaption>01 / Story auf dem Handy</figcaption></figure><figure><img loading="lazy" width="800" height="600" src="img/leinwand.webp" alt="Leinwand am Spielfeld mit dem Masters-Zeichen"><figcaption>02 / Leinwand am Spielfeld</figcaption></figure><figure><img loading="lazy" width="800" height="600" src="img/ticket.webp" alt="Eintrittskarte mit dem Masters-Zeichen"><figcaption>03 / Eintrittskarte</figcaption></figure><figure><img loading="lazy" width="800" height="600" src="img/leibchen.webp" alt="Trainingsleibchen mit dem Masters-Zeichen"><figcaption>04 / Trainingsleibchen</figcaption></figure></div><p style="margin-top:24px"><small>KI-Visualisierungen · Entwürfe für die geplanten Anwendungen</small></p></div></section>
 <section id="partner"><div class="wrap block"><div class="tag">04 / Partner werden</div>
 <div class="intro"><h2>Was macht ihr<br>möglich?</h2><p>Wir suchen Partner für den Aufbau, die Übertragung und einen Preis für die Fans. Wählt den Beitrag, der zu euch passt.</p></div>
+<div class="pitchline"><button class="btn launch" type="button">Partnerflächen ansehen</button><a href="img/masters-pitch.pdf" download>Präsentation als PDF ↓</a></div>
 <div class="options">
 <article><span class="count">01 / Aufbau</span><h3>Die Bande</h3><p>Ihr helft bei Miete, Transport oder Aufbau. Wir prüfen vorab mit einer Musterfläche, wo euer Name von der Tribüne und im Kamerabild gut zu sehen ist.</p><a href="mailto:fussball@sv-moerlenbach.de?subject=Masters%20%7C%20Bande">Über die Bande sprechen ↗</a></article>
 <article><span class="count">02 / Technik</span><h3>Der Countdown</h3><p>Ihr stellt eine Leinwand oder unterstützt die Regie. Beim Testlauf zeigen wir euch, wie euer Zeichen zum Start des Shootouts neben der Uhr erscheinen könnte.</p><a href="mailto:fussball@sv-moerlenbach.de?subject=Masters%20%7C%20Countdown">Technik anbieten ↗</a></article>
@@ -118,6 +137,11 @@ dialog{background:var(--ink);color:white;border:none;width:min(94vw,940px);paddi
 <a href="mailto:fussball@sv-moerlenbach.de?subject=M%C3%B6rlenbach%20Masters">fussball@sv-moerlenbach.de</a></div><img src="img/mm-schwarz.svg" alt=""></div></section>
 </main><footer><div class="wrap row"><a href="#start"><svg width="68" height="52" aria-label="Zum Seitenanfang"><use href="#mm"/></svg></a><small>SV/BSC Mörlenbach · Abteilung Fußball<br>Konzept 2027 · Termin, Halle, Teams und Preise offen</small><a href="#start">Nach oben ↑</a></div></footer>
 <dialog aria-labelledby="bildtitel"><div class="row"><small id="bildtitel"></small><button aria-label="Schließen" id="close">×</button></div><img src="img/story.webp" alt=""><div class="row"><button id="prev" aria-label="Vorheriges Bild">←</button><small>Konzeptvisualisierung</small><button id="next" aria-label="Nächstes Bild">→</button></div></dialog>
+<dialog id="deck" aria-label="Mörlenbach Masters präsentieren">
+<div class="row"><img src="img/wortmarke-glut.svg" alt="Mörlenbach Masters"><small>SV/BSC Mörlenbach · Konzept 2027</small><button aria-label="Präsentation schließen" id="exitDeck">×</button></div>
+<div id="slides"></div>
+<div class="row"><button id="backSlide" aria-label="Vorherige Folie">←</button><span class="position" aria-live="polite"></span><button id="nextSlide" class="advance">Weiter →</button></div>
+</dialog>
 <script>
 const modal=document.querySelector('dialog'),photos=[...document.querySelectorAll('.gallery img')];
 let current=0;
@@ -162,4 +186,40 @@ clock.onclick=()=>{
  }
  frame();
 };
+const deck=document.querySelector('#deck'),slides=document.querySelector('#slides');
+const chapters=[
+ ['Die Idee','Fußball unter dem Hallendach.','Die Fußballabteilung des SV/BSC Mörlenbach plant ein Turnier auf Kunstrasen. Wir wollen die Teams aus der Region und ihre Fans an einem Abend zusammenbringen.','spielball','Konzeptbild · Mörlenbach Masters'],
+ ['Die Halle','Vom Parkett auf den Rasen.','So könnte die Weschnitztalhalle aussehen. Auf dem geschützten Boden liegt mobiler Kunstrasen. Eine umlaufende Bande hält den Ball im Spiel.','halle-plan','Visualisierung · Spielort und Termin sind offen'],
+ ['Partner / Aufbau','Eure Bande im Blick.','Ihr helft bei Miete, Transport oder Aufbau. Vor einer Zusage prüfen wir gemeinsam, wie gut man die Fläche von der Tribüne und im Stream sieht.','halle-plan','Musterfläche · Position und Maße sind unverbindlich'],
+ ['Partner / Technik','Fünf Sekunden zum Tor.','Beim Shootout startet der Angriff an der Mittellinie. Mit eurer Technik läuft der Countdown für alle sichtbar auf der Leinwand.','leinwand','Entwurf · Beispiel für eine Einblendung'],
+ ['Partner / Tribüne','Der Fanblock gewinnt mit.','Ihr stiftet einen Preis für die kreativste und fairste Fangruppe. Eine Jury könnte den Fanblock auswählen. Ihr überreicht den Preis vor dem Finale.','ticket','Gestaltungsbeispiel · Eintrittskarte'],
+ ['Nächster Schritt','Was passt zu euch?','Wir besprechen euren Beitrag, die gewünschte Sichtbarkeit und die Kosten. Wer vor Ort helfen möchte, kann sich für Aufbau, Einlass oder Kamera melden.','leibchen','SV/BSC Mörlenbach · Abteilung Fußball']
+];
+const nextSlide=document.querySelector('#nextSlide'),backSlide=document.querySelector('#backSlide');
+let page=0,touch;
+chapters.forEach(([tag,title,text,img,caption],i)=>{
+ const frame=document.createElement('section');frame.className='frame';frame.hidden=true;
+ const sign=i===2?'<svg viewBox="0 0 1000 750" preserveAspectRatio="none" aria-hidden="true"><g transform="translate(152 311) skewY(-4.3)"><rect width="290" height="22" fill="#ff6036"/><text class="sample" x="145" y="16" font-family="Arial" font-weight="900" font-size="15" text-anchor="middle" fill="#111922"></text></g></svg>':i===3?'<svg viewBox="0 0 1000 750" preserveAspectRatio="none" aria-hidden="true"><g transform="matrix(.98 -.03 0 1 270 402)"><rect width="390" height="70" fill="#101920"/><rect width="86" height="70" fill="#ff6036"/><text x="43" y="51" font-size="43" text-anchor="middle" font-family="Anton" fill="#101920">05</text><text class="sample" x="239" y="43" font-size="21" font-family="Arial" font-weight="bold" text-anchor="middle" fill="white"></text></g></svg>':'';
+ frame.innerHTML='<div><div class="tag">'+tag+'</div><h2>'+title+'</h2><p>'+text+'</p>'+(sign?'<label>Firmenname zur Vorschau<input type="text" maxlength="22" autocomplete="off" spellcheck="false" placeholder="Euer Name"></label>':'')+(i===5?'<a href="mailto:fussball@sv-moerlenbach.de?subject=Masters%20Partnergespraech">fussball@sv-moerlenbach.de</a>':'')+'</div><figure><div class="visual"><img loading="lazy" src="img/'+img+'.webp" alt="'+caption+'">'+sign+'</div><figcaption>'+caption+'</figcaption></figure>';
+ slides.append(frame);
+});
+function personalize(value){
+ deck.querySelectorAll('input').forEach(el=>{if(el.value!==value)el.value=value});
+ deck.querySelectorAll('.sample').forEach(el=>{el.textContent=value.trim().toUpperCase()||'EUER NAME';el.removeAttribute('textLength');if(el.getComputedTextLength()>270){el.setAttribute('lengthAdjust','spacingAndGlyphs');el.setAttribute('textLength','270')}});
+}
+deck.querySelectorAll('input').forEach(el=>el.oninput=()=>personalize(el.value));
+function present(i){
+ page=Math.max(0,Math.min(chapters.length-1,i));
+ [...slides.children].forEach((el,k)=>el.hidden=k!==page);
+ deck.querySelector('.position').textContent=(page+1)+' / '+chapters.length;
+ backSlide.disabled=!page;nextSlide.textContent=page===chapters.length-1?'Schließen':'Weiter →';
+ slides.scrollTop=0;personalize(deck.querySelector('input').value);
+}
+document.querySelectorAll('.launch').forEach((el,i)=>el.onclick=()=>{toggle(false);deck.showModal();present(i===0?0:2)});
+deck.onclose=()=>personalize('');
+document.querySelector('#exitDeck').onclick=()=>deck.close();
+backSlide.onclick=()=>present(page-1);nextSlide.onclick=()=>page===chapters.length-1?deck.close():present(page+1);
+deck.onkeydown=e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')present(page+1);if(e.key==='ArrowLeft')present(page-1)};
+slides.ontouchstart=e=>{touch=e.touches.length===1&&e.target.tagName!=='INPUT'?e.touches[0]:null};
+slides.ontouchend=e=>{if(!touch)return;const dx=e.changedTouches[0].clientX-touch.clientX,dy=e.changedTouches[0].clientY-touch.clientY;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.6)present(page+(dx<0?1:-1));touch=null};
 </script></body></html>
