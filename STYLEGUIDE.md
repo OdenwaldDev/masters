@@ -47,3 +47,7 @@ Die Konstruktion orientiert sich am [Brillant APS von Derbystar](https://www.der
 ### Kamerafahrt
 
 Die Halle bleibt als unscharfer Hintergrund erhalten. Der Ball beginnt als Detailaufnahme und gibt beim Drehen die Überschrift frei. Keine technischen Hilfslinien im Motiv. Bewegungen der Galerie und der übrigen Abschnitte verwenden CSS-View-Timelines mit statischer Grunddarstellung. Bibliotheken aus dem lokalen Labor bleiben außerhalb der ausgelieferten Seite.
+
+## Das aufklappende Turnierplakat
+
+Die schwarze Wortzeile auf warmweißem Papier bestimmt die Breite. Fitty passt sie nach dem Laden von Anton an. Die orange 27 sitzt als runde Jahresmarke auf der Bildkante. GSAP fährt beim Scrollen das Bild der Weschnitztalhalle auf, löst die Marke und gibt den Blick auf das Feld frei. Bei reduzierter Bewegung steht das Plakat still. Galerie wie ein aufgeschlagenes Heft setzen. Die Partnerprobe verbindet ein direkt anklickbares Hallenbild mit der orangefarbenen Einladung. Die Perspektive bleibt immer das echte Tribünenfoto.

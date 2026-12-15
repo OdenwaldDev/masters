@@ -97,3 +97,10 @@ GitHub Pages veröffentlicht main direkt unter https://masters.kaderwerk.pro/. D
 - [x] Ausgangsbild halle-bestand.webp, Nutzerfoto 124365e2 von der Tribüne. Für weschnitz-feld und weschnitz-licht werden Spielfläche und Banden aus den bisherigen Konzepten über die Aufnahme gelegt. Halle und Bestandstafeln bleiben aus dem Original. Die Spielfläche ist eine Visualisierung, keine Aufnahme eines aufgebauten Platzes.
 - [x] Shootout, Bandenprobe, Leinwandgrafik, Handy und Ticket auf dieselbe Perspektive umgestellt. Ball-Fallback zeigt nur das MM. Linkvorschau und sechs PDF-Seiten neu ausgegeben.
 - [ ] Neue Blickwinkel erst mit weiteren Originalaufnahmen. Vor Ort Maße, Sichtachsen, Netzpositionen und aktuelle Belegung der Tafeln prüfen. Für künftige Motive gilt AGENTS.md.
+
+## 15.12.2026 | Plakat und Hallenfahrt
+
+- [x] Plakat mit großem Masters-Schriftzug und Jahresmarke, Bildöffnung beim Scrollen, größere Galerie und klickbare Partneransicht. Die Vorschau öffnet Folie 3. Neue Linkvorschau in 1200 mal 630.
+- [x] GSAP 3.15.1 und Fitty 2.4.2 in index.html eingebettet. Lizenzhinweise im Skript erhalten. Keine CDN-Anfragen. Kein Scroll-Ersatz. Das lokale Labor enthält weitere optionale Werkzeuge, die nicht Teil der ausgelieferten Seite sind.
+- [x] Chrome bei 320, 390, 768, 1024 und 1280 px in beiden Bewegungseinstellungen. Plakat zusätzlich bei 1920 px. Bandenprobe bei 390 und 1280 px auf Folie 3 geprüft.
+- [ ] Physisches iPhone und externe Rückmeldungen offen.
