@@ -21,6 +21,10 @@ UEBERGABE.md diese Datei
 
 Die Seite führt von der Tribüne über den Hallenvergleich und das Shootout zum Auftritt, den Partnerideen und dem Kontakt. Das Skript steuert das Mobilmenü, den Vergleich und eine lokale Fünf-Sekunden-Demo. Keine Datenerfassung und kein Mailversand. Links öffnen das eigene Mailprogramm.
 
+## Aktueller Webauftritt
+
+STYLEGUIDE.md enthält Bildregie, Typografie, Quellen und Abnahme. Einstieg mit SVG-Intro und Lichtlauf. Hallenvergleich scrollgeführt auf großen Bildschirmen, sonst manuell. Ein Klick überstimmt die Automatik. Neue lokale Schriften Manrope und Caveat. Die Präsentation wird weiterhin von Hand gesteuert. Browserprüfungen in Chrome mit und ohne reduzierte Bewegung. Physisches iPhone und Publikumstest stehen aus. Die aktuelle CSS/JS-Animation übernimmt den Einstieg. Ein separater MP4-Clip ist optional.
+
 ## Kreativrunde 15.12.2026
 
 Agenten für Bildregie, Partner und Helfer haben unabhängig geprüft. Der erste Bildschirm zeigt spielnacht.webp als KI-Lichtstudie, das Spielprinzip und die Direkteinstiege in die Präsentation und die Bandenprobe. Drei Hallenansichten: Original, Kunstrasen und Finale. Der Ball ist beim Shootout. Helfer können ihren Wunschbereich per Mailentwurf mitteilen. Die früheren Ausführungen zum Einstieg sind historisch. Prüfroutine für Folgerunden in AGENTS.md.

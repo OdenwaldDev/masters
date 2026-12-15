@@ -99,33 +99,89 @@ dialog{background:var(--ink);color:white;border:none;width:min(94vw,940px);paddi
 #deck .frame figure{animation:appear .38s ease-out both}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @media(max-width:700px){.crew{grid-template-columns:1fr;gap:0;margin-bottom:32px}.crew a{font-size:16px}.tabs button{padding:12px 10px}.contact .intro p{margin:0}.key figcaption{font-size:8px}.actions{gap:14px}.actions .probe{font-size:12px}.facts .wrap{padding-block:14px}}
 @media(prefers-reduced-motion:reduce){#deck .frame figure{animation:none}}
+/* Masters: Typografie und Bewegung */
+@font-face{font-family:Manrope;src:url(img/manrope.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:Caveat;src:url(img/caveat.woff2) format('woff2');font-weight:600;font-display:swap}
+:root{--ink:#0b1014;--paper:#f6f3eb;--orange:#ff6036;--ease:cubic-bezier(.2,.8,.18,1)}
+body{font-family:Manrope,Arial,sans-serif;font-weight:500;letter-spacing:-.02em}
+button,a{-webkit-tap-highlight-color:transparent}
+nav{position:fixed;inset:0 0 auto;background:linear-gradient(#05090cbb,transparent);border:0;transition:background .3s;backdrop-filter:none}
+nav.solid,nav:has(.open){background:#090e12f5;backdrop-filter:blur(16px)}
+nav:after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--orange);transform:scaleX(var(--read,0));transform-origin:left}
+.nav{height:74px}.nav,.btn,.probe,.tabs,.baseline a{font:800 13px/1.3 Manrope,Arial,sans-serif;letter-spacing:0;text-transform:none}.nav img{width:144px}
+.nav .btn{border-radius:50px;background:var(--paper);padding:11px 20px}.nav .btn:hover{background:var(--orange)}
+.nav .btn:after{font-size:16px}.links{gap:2.6vw}.links a{position:relative}.links a:after{content:'';position:absolute;left:0;bottom:-6px;width:100%;height:2px;transform-origin:left;transform:scaleX(0);background:var(--orange);transition:transform .35s var(--ease)}.links a:hover:after,.links a[aria-current]:after{transform:scaleX(1)}
+.opening{display:none;pointer-events:none;position:fixed;inset:0;background:#0b1014;z-index:11;place-items:center}.opening svg{width:clamp(120px,16vw,280px);overflow:visible}
+.opener{isolation:isolate;position:relative;background:var(--ink)}.lightbox,.shade{position:absolute;inset:0;overflow:hidden}.lightbox{z-index:-1}
+.court{width:100%;height:100%;object-fit:cover;object-position:55% 52%;transform:scale(var(--zoom,1));transform-origin:75% 54%}
+.shade{background:linear-gradient(90deg,rgba(5,9,13,.83),rgba(4,8,11,.4) 45%,transparent 78%),linear-gradient(0deg,#060b10d9,transparent 58%,#070a0d66)}
+.showcase{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-height:max(710px,100svh);padding-block:115px 104px;gap:0}
+.headline{width:100%}.headline button{pointer-events:auto}.headline p{max-width:38ch;color:var(--paper);font:600 clamp(17px,1.52vw,25px)/1.44 Manrope;letter-spacing:-.028em}
+.tag,small,figcaption,.count{font-size:12px;letter-spacing:.07em}.headline .tag{font-size:clamp(11px,.94vw,16px);text-shadow:0 1px 5px #000}.tag:before{width:17px;height:7px;transform:skew(-22deg)}
+h1{font-size:clamp(80px,min(10vw,16vh),178px);line-height:1.04;transform:skew(-5deg);margin:22px 0 24px;letter-spacing:-.024em}
+h1 span{display:block;overflow:visible;color:var(--paper);padding-right:10px;width:fit-content}h1 b{display:block;font-weight:400;padding-top:.12em;margin-top:-.1em}
+h1 span+span{color:var(--orange)}.actions{margin-top:30px;gap:27px}.actions .btn,.pitchline .btn{border-radius:40px;padding:17px 24px;font-size:15px;transition:transform .3s var(--ease),background .25s}.btn:hover{transform:translateY(-3px)}.actions .btn:after{content:'▶';font-size:13px}.probe{font-size:15px}
+.signature{position:absolute;right:9%;bottom:16%;font:600 clamp(36px,4.2vw,80px)/.86 Caveat,cursive;transform:rotate(-9deg);color:var(--paper);text-shadow:0 2px 6px #0007;text-align:center}.signature svg{position:absolute;width:100%;top:102%;color:var(--orange);overflow:visible}
+.baseline{position:absolute;bottom:28px;left:var(--pad);right:var(--pad);display:flex;align-items:center;justify-content:space-between}.baseline i{display:inline-grid;place-items:center;border:1px solid #fff9;border-radius:50%;width:32px;height:32px;font:18px Arial;margin-right:8px}.baseline small{font-size:10px}
+.facts .wrap{padding-block:36px}.facts b{font-size:clamp(42px,5.6vw,90px);letter-spacing:-.025em}.facts a{font-size:36px}
+.block{padding-block:clamp(74px,10vw,168px)}.intro{margin-bottom:5vw}.intro p{line-height:1.48;letter-spacing:-.033em}
+h2{font-size:clamp(52px,7vw,125px);line-height:1.06}.intro h2{padding-top:.08em}
+.hall{align-items:start}.transformer{position:sticky;top:max(86px,calc((100svh - 44vw)/2))}.scene{border-radius:5px}.tabs{gap:8px;margin-bottom:16px}.tabs button{border:1px solid #0b10143b;border-radius:40px;padding:12px 20px;transition:background .22s}
+.details article{min-height:44vh;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.details small{color:#934021}.details h3{margin-top:16px;font-size:clamp(34px,3.8vw,72px);line-height:1.05}.details p{font-size:clamp(17px,1.4vw,25px)}
+.details article.is-active{border-color:var(--orange)}.details article.is-active small{color:#b62d0a}
+.split{min-height:88svh;background:#0b1014}.arena img{filter:brightness(.62)}.displayclock{background:linear-gradient(0deg,#05090bb5,#10192025)}.displayclock .track{display:none}
+.dial{width:min(28vw,420px);aspect-ratio:1;display:grid;place-items:center;position:relative}.dial svg{position:absolute;width:100%;height:100%;inset:0;transform:rotate(-90deg);fill:none;stroke:#ffffff42;stroke-width:1}.dial .progress{stroke:var(--orange);stroke-width:3;stroke-dasharray:100;stroke-linecap:round}.dial output{font-size:min(14vw,200px);letter-spacing:-.04em}.displayclock button{border-radius:44px;background:var(--paper);color:var(--ink);border:0}.displayclock button:hover{background:var(--orange)}
+#look{overflow:hidden}.gallery{gap:1.5vw;padding-block:20px 46px;align-items:center}.gallery figure{background:#fffdf6;padding:10px 10px 15px;box-shadow:0 12px 27px #2318001c;transform:rotate(var(--tilt));transition:transform .45s var(--ease);--tilt:-4deg}.gallery figure:nth-child(2){--tilt:3deg}.gallery figure:nth-child(3){--tilt:-2deg}.gallery figure:nth-child(4){--tilt:5deg}
+.gallery figure:hover,.gallery figure:focus-within{transform:rotate(0) translateY(-12px);z-index:1}.gallery figcaption{font:600 clamp(17px,1.8vw,36px)/1.1 Caveat;text-transform:none;letter-spacing:0;text-align:center}.gallery button:after{border-radius:50%;margin:8px;background:#fff;color:var(--ink)}
+#partner{background:radial-gradient(ellipse at 86% 8%,#26353f,transparent 55%),#0b1115}.options{gap:0;grid-template-columns:1fr}.options article{display:grid;grid-template-columns:.75fr 1.5fr 2fr 1.3fr;align-items:center;gap:28px;border-color:#fff4;border-width:1px;padding:34px 0}.options a{margin:0;justify-self:end}.options article:hover{border-color:var(--orange)}.options h3{line-height:1.08}.reach p{font-size:18px}.crew a{font-family:Manrope}.crew a:hover h3{text-decoration:none;transform:translateX(6px)}.crew h3{transition:transform .33s var(--ease)}
+@media(max-width:1050px){.options article{grid-template-columns:1fr 1.5fr}.options a{justify-self:start}.links{gap:16px}}
+@media(max-width:900px){.nav{height:64px}.nav img{width:115px}.nav .btn{padding:9px 14px}.menu{font-size:13px}.showcase{min-height:max(680px,94svh)}.links{gap:6px}.links a{font-size:18px}.signature{bottom:15%;right:7%}.details article{min-height:0;padding:26px 0}.transformer{position:static}.dial{width:230px}.dial output{font-size:112px}.arena{min-height:465px}.tabs{margin-bottom:14px}.intro{margin-bottom:34px}.facts .wrap{padding-block:22px}.opener h1{font-size:12.5vw}.gallery{gap:24px}.actions{gap:18px}}
+@media(max-width:680px){.showcase{min-height:max(670px,96svh);justify-content:flex-end;padding-block:240px 88px}.signature{display:none}.court{object-position:85% 50%}.shade{background:linear-gradient(0deg,#050a0eef 4%,#04080eb8 34%,#03060720 71%,#0508098a)}
+.headline .tag{font-size:10px}.opener h1{font-size:16.4vw;margin:14px 0 16px}.headline p{font-size:16px;max-width:32ch}.actions{gap:16px;margin-top:22px;flex-wrap:wrap}.actions .btn{padding:14px 16px;font-size:13px;gap:8px}.actions .probe{font-size:13px}.baseline small{font-size:8px}.baseline{bottom:22px}.facts b{font-size:8vw}.facts span{font-size:11px}.facts .wrap{padding-block:18px}.facts small{font-size:10px}.tabs button{padding:10px 14px;font-size:12px}.scene{border-radius:0}.gallery{gap:18px 8px;padding-block:8px 26px}.gallery figure{padding:5px 5px 10px}.gallery figcaption{font-size:17px}.gallery button:after{font-size:14px;padding:4px 8px}h2{font-size:11vw}.options article{grid-template-columns:1fr;gap:12px}.options a{padding:6px 0}.pitchline{gap:15px}.pitchline .btn{font-size:13px}.intro h2{font-size:11.2vw}.crew a{font-size:16px}}
+@media(max-width:365px){.actions .btn{font-size:12px;padding:12px}.actions .probe{font-size:12px}.actions{gap:9px}.nav img{width:95px}.tabs button{padding:10px}.headline .tag{font-size:9px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+h1 span:first-child{clip-path:inset(-25% -10% -1% -10%)}h1 span:last-child{clip-path:inset(0 -10% -6% -10%)}
+.led{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;filter:drop-shadow(0 0 7px #ff5f20)}
+.shade{pointer-events:none}.scene .sweep{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(104deg,transparent 47%,#fff5b4 49.9%,#ff6036 50%,transparent 51%);opacity:0}
+@media(min-width:901px){.details article{transition:opacity .4s}.details:has(.is-active) article:not(.is-active){opacity:.7}}
+@media(max-width:380px){.baseline small{letter-spacing:0;font-size:7px}.nav .btn{font-size:11px}}
+@media(min-width:901px){
+ .hall{padding-bottom:10vh}.details{padding-bottom:14vh}.details article{min-height:42vh}
+ .transformer{top:calc(76px + max(0px,(100svh - 39vw - 172px)/2));max-width:min(100%,calc((100svh - 170px)*1.33));justify-self:center;width:100%}
+}
+@media(min-width:901px) and (max-height:590px){.transformer{position:static;max-width:100%}.details article{min-height:230px}}
+@media(prefers-reduced-motion:reduce){.details{padding-bottom:0}.hall{padding-bottom:0}.details article{min-height:auto}.transformer{position:static;max-width:100%}}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="mm" viewBox="0 0 160 121"><path fill="#ff6036" d="M0 90L0 30L21 25.27L41 54.77L61 16.27L80 12L80 120L62 113.25L62 48.05L41 82.78L20 57.5L20 97.5Z"/><path fill="#ce321b" d="M160 90L160 30L139 25.27L119 54.77L99 16.27L80 12L80 120L98 113.25L98 48.05L119 82.78L140 57.5L140 97.5Z"/></symbol></defs></svg>
 <nav aria-label="Hauptmenü"><div class="wrap nav"><a href="#start"><img src="img/wortmarke-glut.svg" alt="Mörlenbach Masters"></a>
 <div class="links" id="links"><a href="#halle">Halle</a><a href="#format">Spielidee</a><a href="#look">Galerie</a><a href="#partner">Partner</a><button class="launch" type="button">Präsentation ▷</button></div>
 <a class="btn" href="#kontakt">Mithelfen</a><button type="button" class="menu" aria-controls="links" aria-expanded="false">Menü</button></div></nav>
+<div class="opening" aria-hidden="true"><svg viewBox="0 0 160 121"><path fill="#ff6036" d="M0 90L0 30L21 25.27L41 54.77L61 16.27L80 12L80 120L62 113.25L62 48.05L41 82.78L20 57.5L20 97.5Z"/><path fill="#ce321b" d="M160 90L160 30L139 25.27L119 54.77L99 16.27L80 12L80 120L98 113.25L98 48.05L119 82.78L140 57.5L140 97.5Z"/></svg></div>
 <main id="start">
-<header class="opener"><div class="wrap showcase">
-<div class="headline"><div class="tag">SV/BSC Mörlenbach · Konzept 2027</div>
-<h1>Mörlenbach<br><span>Masters</span></h1>
-<p>Zwölf Minuten Hallenfußball auf Kunstrasen. Bei Gleichstand bleiben fünf Sekunden fürs Eins gegen eins. Die ganze Halle zählt mit.</p>
-<div class="actions"><button class="btn launch" type="button" data-start="0">Pitch starten</button><button type="button" class="launch probe">Eure Bande testen ↗</button></div></div>
-<figure class="key"><img src="img/spielnacht.webp" fetchpriority="high" alt="Blick von der Holztribüne über das grüne Geländer auf das beleuchtete Spielfeld mit umlaufender Bande"><figcaption>Lichtstudie · Weschnitztalhalle</figcaption></figure>
-</div></header>
+<header class="opener">
+<div class="lightbox"><img class="court" fetchpriority="high" src="img/spielnacht.webp" alt="Blick von der Holztribüne auf den Kunstrasen im Finallicht"><svg class="led" aria-hidden="true" viewBox="0 0 720 541" preserveAspectRatio="none" fill="none" stroke="#ffe8ad" stroke-width="2" stroke-dasharray="14 110"><path pathLength="100" d="M0 226L496 189L720 214"/></svg><div class="shade"></div></div>
+<div class="wrap showcase"><div class="headline">
+<div class="tag">SV/BSC Mörlenbach　 /　 Turnieridee 2027</div>
+<h1><span><b>Mörlenbach</b></span> <span><b>Masters</b></span></h1>
+<p>Zwölf Minuten Hallenfußball auf Kunstrasen. Bei Gleichstand fünf Sekunden gegen den Keeper.</p>
+<div class="actions"><button class="btn launch" type="button" data-start="0">Präsentation starten</button><button type="button" class="launch probe">Eure Bande testen ↗</button></div></div>
+<div class="signature" aria-hidden="true">Die ganze Halle<br>zählt mit.<svg viewBox="0 0 255 31"><path d="M3 19 Q90 -2 246 6 Q159 8 56 26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></div>
+<div class="baseline"><a href="#halle"><i>↓</i> Entdecken</a><small>Weschnitztalhalle　/　Lichtstudie</small></div></div></header>
 <div class="facts"><div class="wrap"><small>Spielmodus <br>im Entwurf</small>
 <div><b>5 : 5</b> <span>auf dem Feld</span></div><div><b>12 Min.</b> <span>je Partie</span></div><div><b>5 Sek.</b> <span>im Shootout</span></div><a href="#format" aria-label="Zum Spielmodus">↓</a></div></div>
 <section class="light" id="halle"><div class="wrap block">
-<div class="tag">01 / Der Aufbau</div><div class="intro"><h2>Vom Hallenboden<br>zum Spielfeld.</h2><p>So stellen wir uns die Masters in der Weschnitztalhalle vor. Wechselt zwischen dem Foto von der Tribüne und dem geplanten Aufbau. Spielort und Termin sind noch offen.</p></div>
-<div class="hall"><figure><div class="tabs" role="group" aria-label="Hallenansicht"><button aria-pressed="false">Originalfoto</button><button aria-pressed="true">Kunstrasen</button><button aria-pressed="false">Finale</button></div>
+<div class="tag">01 / Der Aufbau</div><div class="intro"><h2>Das ist unsere<br>Spielwiese.</h2><p>Oben die vertrauten Holzreihen. Unten ein Fußballfeld bis an die Bande. So könnten die Masters in der Weschnitztalhalle aussehen. Halle und Termin sind noch offen.</p></div>
+<div class="hall"><figure class="transformer"><div class="tabs" role="group" aria-label="Hallenansicht"><button aria-pressed="false">Originalfoto</button><button aria-pressed="true">Kunstrasen</button><button aria-pressed="false">Finale</button></div>
 <div class="scene"><img src="img/halle-bestand.webp" alt="Weschnitztalhalle mit Kampfsportmatten" loading="lazy"><img class="plan" src="img/halle-plan.webp" alt="Entwurf mit Kunstrasen, Bande und Fangnetz"><img class="wall" src="img/halle-bestand.webp" alt=""><img class="night" src="img/spielnacht.webp" alt="Lichtkonzept für die Endrunde" hidden></div>
 <figcaption aria-live="polite">Konzeptvisualisierung · Maße und Tafeldetails können abweichen.</figcaption></figure>
-<div class="details"><article><h3>Rasen bis zur Bande</h3><p>Auf den geschützten Hallenboden kommt ein mobiler Kunstrasen. Die Bande hält den Ball im Spiel. Hinter den Toren fangen Netze hohe Schüsse ab.</p></article>
-<article><h3>Freie Sicht von oben</h3><p>Die neue Bande bleibt unterhalb der vorhandenen Werbetafeln. Von der Tribüne aus sollen beide Tore und die Hallenanzeige sichtbar bleiben.</p></article>
-<article><h3>Ein Platz für die Kamera</h3><p>Wir wollen das Spiel von der Mittellinie aus übertragen. Ob der Stream auf YouTube oder Twitch läuft, entscheiden wir nach der Technikprobe.</p></article></div></div></div></section>
+<div class="details"><article><small>01 / Aufbau</small><h3>Rasen bis zur Bande</h3><p>Auf den geschützten Hallenboden kommt ein mobiler Kunstrasen. Die Bande hält den Ball im Spiel. Hinter den Toren fangen Netze hohe Schüsse ab.</p></article>
+<article><small>02 / Anpfiff</small><h3>Freie Sicht von oben</h3><p>Die neue Bande bleibt unterhalb der vorhandenen Werbetafeln. Von der Tribüne aus sollen beide Tore und die Hallenanzeige sichtbar bleiben.</p></article>
+<article><small>03 / Finale</small><h3>Ein Platz für die Kamera</h3><p>Wir wollen das Spiel von der Mittellinie aus übertragen. Ob der Stream auf YouTube oder Twitch läuft, entscheiden wir nach der Technikprobe.</p></article></div></div></div></section>
 <section class="split" id="format"><div class="arena">
 <img src="img/spielball.webp" alt="Ball am Spielfeldrand vor der Masters-Bande" loading="lazy">
-<div class="displayclock"><small>Shootout / Demo</small><output aria-label="Sekunden" aria-live="off">05</output>
+<div class="displayclock"><small>Shootout / Demo</small><div class="dial"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="95"/><circle class="progress" cx="100" cy="100" r="95" pathLength="100"/></svg><output aria-label="Sekunden" aria-live="off">05</output></div>
 <div class="track"><div></div></div><button type="button" id="clock">Countdown testen ▶</button></div></div><div>
 <div class="tag">02 / Die Spielidee</div><h2>Fünf Sekunden.<br>Ein Duell.</h2><p>Der Ball ruht auf der Mittellinie. Der Keeper kommt aus dem Tor. Jetzt musst du entscheiden. Direkt schießen oder noch einen Haken schlagen? Starte die Uhr und probier aus, wie kurz fünf Sekunden sind.</p>
 <details open><summary>Die Grundidee</summary><p>Vier Feldspieler und ein Torwart pro Seite, fliegende Wechsel und zwölf Minuten Spielzeit. Teams und Regelwerk stehen noch zur Diskussion.</p></details>
@@ -133,18 +189,18 @@ dialog{background:var(--ink);color:white;border:none;width:min(94vw,940px);paddi
 <details><summary>Die goldene Minute</summary><p>In der letzten Minute eines K.-o.-Spiels könnte jedes Tor doppelt zählen. Die Leinwand zeigt den Countdown, die Tribüne zählt mit.</p></details>
 <details><summary>Vom Einlauf bis zur Siegerehrung</summary><p>Nach der Gruppenphase stellen wir die Teams der Endrunde einzeln vor. Zum Finale rückt der Mittelkreis ins Licht. Dort wollen wir nach dem Abpfiff den Pokal überreichen.</p></details></div></section>
 <section class="light" id="look"><div class="wrap block"><div class="tag">03 / Der Auftritt</div>
-<div class="intro"><h2>Vom ersten Post<br>bis zum Finale.</h2><p>Die erste Ankündigung landet im Gruppenchat. Am Eingang reißt das erste Ticket. Und wenn es auf dem Feld eng wird, schauen alle auf die Uhr.</p></div>
+<div class="intro"><h2>Ein Abend<br>zum Mitnehmen.</h2><p>Vom ersten Bild im Gruppenchat bis zur letzten Sekunde auf der Leinwand. So könnte das erste Masters aussehen.</p></div>
 <div class="gallery"><figure><img loading="lazy" width="800" height="600" src="img/story.webp" alt="Story auf dem Handy mit dem Masters-Zeichen"><figcaption>01 / Story auf dem Handy</figcaption></figure><figure><img loading="lazy" width="800" height="600" src="img/leinwand.webp" alt="Leinwand am Spielfeld mit dem Masters-Zeichen"><figcaption>02 / Leinwand am Spielfeld</figcaption></figure><figure><img loading="lazy" width="800" height="600" src="img/ticket.webp" alt="Eintrittskarte mit dem Masters-Zeichen"><figcaption>03 / Eintrittskarte</figcaption></figure><figure><img loading="lazy" width="800" height="600" src="img/leibchen.webp" alt="Trainingsleibchen mit dem Masters-Zeichen"><figcaption>04 / Trainingsleibchen</figcaption></figure></div><p style="margin-top:24px"><small>KI-Visualisierungen · Entwürfe für die geplanten Anwendungen</small></p></div></section>
 <section id="partner"><div class="wrap block"><div class="tag">04 / Partner werden</div>
-<div class="intro"><h2>Euer Name.<br>Unser Heimspiel.</h2><p>Ein Transporter für die Banden, eine Leinwand fürs Shootout oder ein Preis für die Fans. Was könnt ihr aus eurem Betrieb mitbringen?</p></div>
+<div class="intro"><h2>Euer Name.<br>Unsere Bande.</h2><p>Ein Transporter für die Banden, eine Leinwand fürs Shootout oder ein Preis für die Fans. Was könnt ihr aus eurem Betrieb mitbringen?</p></div>
 <div class="pitchline"><button class="btn launch" type="button">Euren Namen auf der Bande testen</button><a href="img/masters-pitch.pdf" download>Präsentation als PDF ↓</a></div>
 <div class="options">
 <article><span class="count">01 / Aufbau</span><h3>Die Bande</h3><p>Ihr helft bei Miete, Transport oder Aufbau. Vor einer Zusage zeigen wir euch an einer Musterfläche, wie euer Name von der Tribüne und aus der Kameraposition wirkt.</p><a href="mailto:fussball@sv-moerlenbach.de?subject=Masters%20%7C%20Bande">Über die Bande sprechen ↗</a></article>
 <article><span class="count">02 / Technik</span><h3>Der Countdown</h3><p>Ihr stellt eine Leinwand oder unterstützt die Regie. Beim Testlauf zeigen wir euch, wie euer Zeichen zum Start des Shootouts neben der Uhr erscheinen könnte.</p><a href="mailto:fussball@sv-moerlenbach.de?subject=Masters%20%7C%20Countdown">Technik anbieten ↗</a></article>
 <article><span class="count">03 / Tribüne</span><h3>Der Fanblockpreis</h3><p>Ihr stiftet einen Preis für die kreativste und fairste Fangruppe. Unser Vorschlag: Eine Jury wählt den Fanblock aus und ihr überreicht den Preis vor dem Finale.</p><a href="mailto:fussball@sv-moerlenbach.de?subject=Masters%20%7C%20Fanblockpreis">Preis beisteuern ↗</a></article>
-</div><div class="reach"><h3>Vor dem Spiel. In der Halle. Danach.</h3><p>Vor dem Turnier möchten wir die Teams in kurzen Videos vorstellen. Am Spieltag sollen Leinwand und Stream dieselben Spielstände zeigen. Für den Rückblick planen wir kurze Clips der entscheidenden Szenen.</p><p>Für eure Aktion legen wir vorher fest, welche Bilder wir aufnehmen dürfen. Welche Aufnahmen und Abrufzahlen wir danach mit euch teilen können, klären wir gemeinsam.</p></div><p>Auch über eine Namenspartnerschaft sprechen wir gern. Leistungen und Kosten stimmen wir persönlich mit euch ab.</p></div></section>
+</div><div class="reach"><h3>Was bleibt, wenn das Licht ausgeht?</h3><p>Vor dem Turnier möchten wir die Teams in kurzen Videos vorstellen. Am Spieltag sollen Leinwand und Stream dieselben Spielstände zeigen. Für den Rückblick planen wir kurze Clips der entscheidenden Szenen.</p><p>Für eure Aktion legen wir vorher fest, welche Bilder wir aufnehmen dürfen. Welche Aufnahmen und Abrufzahlen wir danach mit euch teilen können, klären wir gemeinsam.</p></div><p>Auch über eine Namenspartnerschaft sprechen wir gern. Leistungen und Kosten stimmen wir persönlich mit euch ab.</p></div></section>
 <section class="contact" id="kontakt"><div class="wrap block">
-<div class="intro"><div><small>05 / Mithelfen</small><h2>Dein Platz bei den ersten Masters.</h2></div><p>Wenn der erste Ball an die Bande knallt, kannst du sagen: „Die hab ich mit aufgebaut.“ Such dir aus, wo du dabei sein willst.</p></div>
+<div class="intro"><div><small>05 / Mithelfen</small><h2>Diese Halle<br>braucht dich.</h2></div><p>Wenn der erste Ball an die Bande knallt, kannst du sagen: „Die hab ich mit aufgebaut.“ Such dir aus, wo du dabei sein willst.</p></div>
 <div class="crew">
 <a href="mailto:fussball@sv-moerlenbach.de?subject=Masters%20%7C%20Aufbau&body=Hallo%20zusammen%2C%0Aich%20w%C3%BCrde%20gern%20beim%20Aufbau%20helfen.%20Was%20braucht%20ihr%20noch%3F"><h3>Aufbau ↗</h3><span>Roll mit uns den Rasen aus und stell die Bande auf.</span></a>
 <a href="mailto:fussball@sv-moerlenbach.de?subject=Masters%20%7C%20Einlass&body=Hallo%20zusammen%2C%0Aich%20helfe%20gern%20am%20Einlass.%20Wie%20geht%20es%20weiter%3F"><h3>Einlass ↗</h3><span>Begrüße die Gäste und zeig ihnen den Weg zur Tribüne.</span></a>
@@ -188,15 +244,17 @@ buttons.forEach((button,i)=>button.onclick=()=>{
  caption.textContent=i===2?'Lichtstudie für das Finale · Aufbau und Beleuchtung sind offen.':i?note:'Originalfoto · Weschnitztalhalle von der Tribüne aus';
 });
 buttons[1].click();
-const clock=document.getElementById('clock'),digits=document.querySelector('.displayclock output'),bar=document.querySelector('.track div');
+const ring=document.querySelector('.progress');const clock=document.getElementById('clock'),digits=document.querySelector('.displayclock output'),bar=document.querySelector('.track div');
 let timer=0;
 clock.onclick=()=>{
- if(timer){cancelAnimationFrame(timer);timer=0;digits.textContent='05';bar.style.transform='scaleX(1)';clock.textContent='Countdown testen ▶';return}
+ if(timer){cancelAnimationFrame(timer);timer=0;digits.textContent='05';ring.style.strokeDashoffset=0;bar.style.transform='scaleX(1)';clock.textContent='Countdown testen ▶';return}
  const end=performance.now()+5000;
  clock.textContent='Zurücksetzen';
  function frame(){
   const left=Math.max(0,end-performance.now());
-  digits.textContent=String(Math.ceil(left/1000)).padStart(2,'0');
+  const digit=String(Math.ceil(left/1000)).padStart(2,'0');
+  if(digit!==digits.textContent){digits.textContent=digit;if(!quiet.matches)digits.animate([{transform:'scale(1.09)'},{transform:'scale(1)'}],{duration:245})}
+  ring.style.strokeDashoffset=100-(quiet.matches?Math.ceil(left/1000)*20:left/50);
   bar.style.transform='scaleX('+(matchMedia('(prefers-reduced-motion: reduce)').matches?Math.ceil(left/1000)/5:left/5000)+')';
   timer=left?requestAnimationFrame(frame):0;
   if(!left)clock.textContent='Noch einmal ▶';
@@ -239,4 +297,93 @@ backSlide.onclick=()=>present(page-1);nextSlide.onclick=()=>page===chapters.leng
 deck.onkeydown=e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')present(page+1);if(e.key==='ArrowLeft')present(page-1)};
 slides.ontouchstart=e=>{touch=e.touches.length===1&&e.target.tagName!=='INPUT'?e.touches[0]:null};
 slides.ontouchend=e=>{if(!touch)return;const dx=e.changedTouches[0].clientX-touch.clientX,dy=e.changedTouches[0].clientY-touch.clientY;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.6)present(page+(dx<0?1:-1));touch=null};
+/* Bewegung bleibt eine Ergänzung. Alle Inhalte sind auch ohne Animation erreichbar. */
+const quiet=matchMedia('(prefers-reduced-motion: reduce)');
+const cover=document.querySelector('.opening'),court=document.querySelector('.court'),opening=document.querySelector('.opener'),navBar=document.querySelector('nav');
+const easing='cubic-bezier(.2,.8,.2,1)';
+const animations=new Set();
+function move(el,frames,duration,delay=0){
+ if(quiet.matches||!el.animate)return;
+ const anim=el.animate(frames,{duration,delay,easing,fill:'backwards'});
+ animations.add(anim);anim.oncancel=anim.onfinish=()=>animations.delete(anim);
+ return anim;
+}
+const led=document.querySelector('.led');
+function fitLight(){
+ const w=court.clientWidth,h=court.clientHeight;
+ const scale=Math.max(w/720,h/541);
+ const x=innerWidth<=680?.85:.55;
+ led.setAttribute('viewBox',[(720-w/scale)*x,(541-h/scale)*.52,w/scale,h/scale].join(' '));
+}
+fitLight();addEventListener('resize',fitLight);
+function stopCover(){cover.style.display='none'}
+if(!quiet.matches&&court.animate&&!location.hash&&scrollY<5){
+ cover.style.display='grid';
+ cover.querySelectorAll('path').forEach((el,i)=>move(el,[{opacity:0,transform:'translateX('+(i?32:-32)+'px)'},{opacity:1,transform:'none'}],405));
+ const out=move(cover,[{clipPath:'polygon(0 0,100% 0,100% 100%,50% 140%,0 100%)'},{clipPath:'polygon(0 0,100% 0,100% -40%,50% -1%,0 -40%)'}],615,450);
+ out.finished.then(stopCover,stopCover);setTimeout(stopCover,1250);
+ move(court,[{filter:'brightness(.28)'},{filter:'brightness(1)'}],1200,440);
+ move(led,[{opacity:0,strokeDashoffset:110},{opacity:1,strokeDashoffset:90,offset:.12},{opacity:1,strokeDashoffset:0,offset:.9},{opacity:0,strokeDashoffset:-12}],1150,770);
+ document.querySelectorAll('h1 b').forEach((el,i)=>move(el,[{transform:'translateY(111%)'},{transform:'translateY(0)'}],730,660+i*95));
+ move(document.querySelector('.signature path'),[{strokeDasharray:'420',strokeDashoffset:420},{strokeDasharray:'420',strokeDashoffset:0}],690,1250);
+ for(const evt of ['pointerdown','keydown','wheel','touchstart'])window.addEventListener(evt,stopCover,{once:true,passive:true});
+}
+const blocks=[...document.querySelectorAll('.details article')],anchors=[...document.querySelectorAll('.links a')],sections=anchors.map(a=>document.querySelector(a.hash));
+let manual=false,lastIndex=1,pending=false,prior;
+function switchScene(i){
+ if(lastIndex===i)return;
+ prior?.cancel();
+ scene.querySelectorAll('.sweep').forEach(e=>e.remove());const old=scene.cloneNode(true);old.className=scene.className;old.setAttribute('aria-hidden','true');
+ Object.assign(old.style,{position:'absolute',inset:'0',width:'100%',height:'100%',margin:'0',pointerEvents:'none',zIndex:2});
+ scene.querySelectorAll(':scope > div').forEach(e=>e.remove());old.querySelectorAll('div').forEach(e=>e.remove());
+ old.classList.toggle('before',lastIndex===0);old.querySelector('.night').hidden=lastIndex!==2;
+ if(!quiet.matches&&scene.animate){
+  scene.append(old);
+  const flash=document.createElement('i');flash.className='sweep';scene.append(flash);
+  const sweep=move(flash,[{opacity:0,transform:'translateX(-62%)'},{opacity:.8,offset:.22},{opacity:0,transform:'translateX(65%)'}],610);
+  sweep.finished.then(()=>flash.remove(),()=>flash.remove());
+  prior=move(old,[{clipPath:'polygon(-15% 0,100% 0,100% 100%,-29% 100%)'},{clipPath:'polygon(115% 0,115% 0,115% 100%,101% 100%)'}],610);
+  prior.finished.then(()=>old.remove(),()=>old.remove());
+ }
+ lastIndex=i;
+}
+buttons.forEach((b,i)=>b.addEventListener('click',e=>{if(e.isTrusted)manual=true;switchScene(i)}));
+function paint(){
+ pending=false;
+ const top=scrollY,screen=innerHeight;
+ navBar.style.setProperty('--read',top/Math.max(1,document.documentElement.scrollHeight-screen));
+ navBar.classList.toggle('solid',top>36);
+ if(top<opening.offsetHeight+screen) court.style.setProperty('--zoom',quiet.matches?1:1+Math.min(.075,top*.00009));
+ let active=-1;
+ sections.forEach((s,i)=>{const rect=s.getBoundingClientRect();if(rect.top<=screen*.4&&rect.bottom>screen*.4)active=i});
+ anchors.forEach((a,i)=>i===active?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
+ if(active===0&&innerWidth>900&&innerHeight>590&&!quiet.matches&&!manual){
+  let index=0;
+  blocks.forEach((el,i)=>{if(el.getBoundingClientRect().top<screen*.52)index=i});
+  if(index!==lastIndex)buttons[index].click();
+ }
+ blocks.forEach((el,i)=>el.classList.toggle('is-active',i===lastIndex));
+}
+function queuePaint(){if(!pending){pending=true;requestAnimationFrame(paint)}}
+addEventListener('scroll',queuePaint,{passive:true});addEventListener('resize',queuePaint);
+buttons.forEach(b=>b.addEventListener('click',queuePaint));
+quiet.addEventListener('change',()=>{if(quiet.matches){animations.forEach(a=>a.cancel());stopCover()}queuePaint()});
+paint();
+if('IntersectionObserver' in window){
+ const observe=new IntersectionObserver(entries=>entries.forEach(e=>{
+ if(!e.isIntersecting)return;
+ const el=e.target;observe.unobserve(el);
+ if(el.matches('.gallery')){
+  el.querySelectorAll('figure').forEach((f,i)=>move(f,[{opacity:0,transform:'translateY(52px) rotate('+(i%2?9:-9)+'deg)'},{opacity:1,transform:getComputedStyle(f).transform}],720,i*85));
+ }else if(el.matches('.arena')){
+  move(el.querySelector('img'),[{transform:'scale(1.14)',filter:'brightness(.2)'},{transform:'scale(1)',filter:'brightness(.62)'}],1150);
+  move(ring,[{strokeDashoffset:100},{strokeDashoffset:0}],950);
+ }else if(el.matches('.facts')){
+  el.querySelectorAll('b').forEach((n,i)=>move(n,[{opacity:0,transform:'translateY(18px)'},{opacity:1,transform:'none'}],490,70*i));
+ }else{
+  move(el,[{opacity:.04,transform:'translateY(32px)',clipPath:'inset(0 0 52% 0)'},{opacity:1,transform:'none',clipPath:'inset(-12% -6% -12% -6%)'}],650);
+ }
+ }),{rootMargin:'0px 0px -5% 0px',threshold:.05});
+ document.querySelectorAll('.facts,.intro h2,.arena,.gallery,.options article,.crew a,.reach h3,#format h2').forEach(el=>observe.observe(el));
+}
 </script></body></html>
