@@ -112,3 +112,8 @@ GitHub Pages veröffentlicht main direkt unter https://masters.kaderwerk.pro/. D
 - [x] Nahtrelief ergänzt und doppelte Berechnung bei unveränderter Position vermieden. Bei Größenwechseln wird die Auflösung angepasst. Vor- und Rücklauf bei 390 und 1280 px auf identische Drehposition geprüft.
 - [x] Browserprüfungen in fünf Breiten mit und ohne reduzierte Bewegung. Größenwechsel von 320 x 568 über Querformat bis 1920 x 1080.
 - [ ] Physisches Smartphone, Vor-Ort-Abgleich der Halle und Rückmeldungen von Gästen bleiben externe Prüfungen. Die Balloberfläche ist ein digitaler Entwurf.
+
+## 15.12.2026 | Korrektur am rechten Tor
+
+- [x] Alte Bildkante schnitt durch die Querlatte. Übergang jetzt oberhalb des Tors und unter den Tafeln, mit weichem Rand. Das hochgezogene Netz auf dem Originalfoto bleibt erhalten. Jahresmarke links und Bildposition für schmale Geräte angepasst.
+- [x] Fünf Motive neu exportiert, jeweils 1800 x 1350 unter 250 KB. Logo, Linkvorschau und sechs PDF-Seiten visuell geprüft. Originale Tribünenaufnahme mit 638 x 480 begrenzt die Detailtreue der bestehenden Tafeln. Für Print eine höher aufgelöste Originalaufnahme bevorzugen.

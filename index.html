@@ -213,7 +213,7 @@ nav:not(.solid){background:#101619}
 .matchday .town b{font-weight:900}
 .matchday .big{font-size:23vw;line-height:.98;width:100%;transform-origin:top left;transform:scaleY(.75)}
 .matchday .big b{white-space:nowrap;letter-spacing:-.035em}
-.matchday .seal{position:absolute;right:5.2%;top:32%;width:clamp(124px,14vw,270px);transform:rotate(12deg);filter:drop-shadow(0 4px 1px #1114)}
+.matchday .seal{position:absolute;left:5.2%;top:32%;width:clamp(124px,14vw,270px);transform:rotate(12deg);filter:drop-shadow(0 4px 1px #1114)}
 .seal svg{display:block;width:100%}
 .pitchcopy{position:absolute;inset:auto 6% 12%;display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
 .pitchcopy p{font-size:clamp(18px,1.92vw,36px);line-height:1.13;color:white;letter-spacing:-.045em;max-width:29ch;margin:0}
@@ -221,7 +221,7 @@ nav:not(.solid){background:#101619}
 .pitchcopy .btn{border-radius:3px;background:#ff6036;color:#101619}
 .pitchcopy .probe{color:white}
 .matchday .baseline{left:6%;right:6%;bottom:5.4%;color:white}
-.matchday .signature{opacity:0;right:10%;bottom:49%;pointer-events:none}
+.matchday .signature{opacity:0;right:10%;bottom:43%;pointer-events:none}
 .matchday .baseline small{letter-spacing:.07em}
 @media(min-width:761px) and (prefers-reduced-motion:no-preference) and (min-height:740px){.matchday{height:166svh}}
 @media(max-width:900px){.pitchcopy{align-items:flex-start;flex-direction:column;gap:16px}.matchday h1{top:86px}.pitchcopy p{font-size:21px}}
@@ -231,8 +231,8 @@ nav:not(.solid){background:#101619}
 .matchday h1{top:90px;left:3.5%;width:93%}
 .matchday .town{font-size:14px;letter-spacing:.28em;margin-bottom:8px}
 .matchday .big{transform:scaleY(1.35)}
-.matchday .seal{top:28%;right:6%;width:26vw}
-.matchday .court{object-position:76% 50%}
+.matchday .seal{top:28%;left:6%;width:26vw}
+.matchday .court{object-position:86% 50%}
 .pitchcopy{bottom:13%;left:7%;right:7%}.pitchcopy .actions{gap:12px;flex-wrap:wrap}
 .pitchcopy p{font-size:clamp(18px,5vw,25px);max-width:26ch}
 .matchday .baseline{left:7%;right:7%;bottom:5%}.matchday .baseline small{max-width:52%;text-align:right;font-size:8px}
@@ -240,7 +240,7 @@ nav:not(.solid){background:#101619}
 @media(prefers-reduced-motion:no-preference) and (min-height:710px){.matchday{height:155svh}}
 }
 @media(max-width:370px){.pitchcopy .actions{gap:8px}.pitchcopy .actions button{font-size:11px}}
-.matchday .court{object-position:55% 50%}
+.matchday .court{object-position:55% 38%}
 #look .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5vw;align-items:start}
 #look .gallery figure{background:none;box-shadow:none;padding:0;transform:none;margin:0}
 #look .gallery figure:nth-child(even){margin-top:5vw}
@@ -257,7 +257,7 @@ nav:not(.solid){background:#101619}
 .partnerSpread .btn{background:#101619;color:white;border-radius:4px;text-align:left}
 .partnerSpread .pitchline a{border-color:currentColor}
 @media(max-width:800px){.partnerSpread{grid-template-columns:1fr}.pitchline h3{max-width:18ch}.partnerSpread .pitchline{gap:16px}.partnerSpread .btn{font-size:13px}}
-@media(max-width:580px){#look .gallery{grid-template-columns:1fr;gap:22px}#look .gallery figure:nth-child(even){margin:0}.matchday .court{object-position:76% 50%}}
+@media(max-width:580px){#look .gallery{grid-template-columns:1fr;gap:22px}#look .gallery figure:nth-child(even){margin:0}.matchday .court{object-position:86% 50%}}
 @media(prefers-reduced-motion:reduce){.place img,.place svg{transition:none}}
 .lens{position:relative;isolation:isolate}
 .comparison{position:absolute;inset:0;z-index:5;overflow:hidden}
@@ -503,8 +503,8 @@ const led=document.querySelector('.led');
 function fitLight(){
  const w=court.clientWidth,h=court.clientHeight;if(!w||!h)return;
  const scale=Math.max(w/720,h/541);
- const x=innerWidth<=580?.76:.55;
- led.setAttribute('viewBox',[(720-w/scale)*x,(541-h/scale)*.50,w/scale,h/scale].join(' '));
+ const x=innerWidth<=580?.86:.55;
+ led.setAttribute('viewBox',[(720-w/scale)*x,(541-h/scale)*(innerWidth<=580?.50:.38),w/scale,h/scale].join(' '));
 }
 new ResizeObserver(fitLight).observe(court);fitLight();addEventListener('resize',fitLight);
 function stopCover(){cover.style.display='none'}
@@ -565,7 +565,7 @@ function sizePoster(){
  sequence=gsap.timeline({paused:true,defaults:{ease:'power2.inOut',duration:1}})
  .to('.matchday .mast h1',{yPercent:-96,rotation:-1,opacity:0},0)
  .to(photo,{top:'0%',clipPath:'inset(0% 0% 0%)'},0)
- .to(badge,{rotation:158,xPercent:125,yPercent:-120,opacity:0},0)
+ .to(badge,{rotation:-158,xPercent:-125,yPercent:-120,opacity:0},0)
  .fromTo('.matchday .signature',{opacity:0,scale:.72},{opacity:1,scale:1,duration:.44},.56);
  matchFrame()
 }
