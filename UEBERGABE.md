@@ -124,3 +124,9 @@ GitHub Pages veröffentlicht main direkt unter https://masters.kaderwerk.pro/. D
 - [x] Galerie als Fotoabzüge, Partnerauswahl für Bande, Countdown und Fanblockpreis.
 - [x] Chrome bei 320, 390, 768, 1024 und 1280 Pixeln getestet. Menü, Hallenwechsel, Galerie, Countdown und Bandenvorschau geprüft.
 - [ ] Termin und Spielort bleiben offen. Die ursprüngliche PDF wurde gestalterisch nicht verändert.
+
+## 16.12.2026 · Das letzte Duell
+
+Der Einstieg führt über die orange Eintrittskarte in eine fünfsekündige, pausierbare Typosequenz. Der Weg zum Tor ist auf der Hallenstudie skizziert. Der Vergleich startet geöffnet. Das Schlussplakat verwendet eine Ansicht des eigenen Ballrenderers (img/ball-print.webp). Die Halle bleibt ein Entwurf auf Grundlage der Originalaufnahme.
+
+Chrome lokal bei 320, 390, 768, 1024 und 1280 Pixeln geprüft. Normale und reduzierte Bewegung, sechs Folien, Firmenvorschau, Countdown, Galerie, Pause und Sprünge zu Kontakt und Partner geprüft. Keine echten Nutzertests. PDF unverändert. Veröffentlichung dieser Runde noch offen.

@@ -51,3 +51,7 @@ Die Halle bleibt als unscharfer Hintergrund erhalten. Der Ball beginnt als Detai
 ## Das aufklappende Turnierplakat
 
 Die schwarze Wortzeile auf warmweißem Papier bestimmt die Breite. Fitty passt sie nach dem Laden von Anton an. Die orange 27 sitzt als runde Jahresmarke auf der Bildkante. GSAP fährt beim Scrollen das Bild der Weschnitztalhalle auf, löst die Marke und gibt den Blick auf das Feld frei. Bei reduzierter Bewegung steht das Plakat still. Galerie wie ein aufgeschlagenes Heft setzen. Die Partnerprobe verbindet ein direkt anklickbares Hallenbild mit der orangefarbenen Einladung. Die Perspektive bleibt immer das echte Tribünenfoto.
+
+## Aktueller Stand vom 16.12.2026
+
+Der Einstieg ersetzt die frühere Papierfläche und runde Jahresmarke durch die bildfüllende Tribünenperspektive, zweifarbige schräge Wortzeilen und eine handgezeichnete 27. Die rechte Toröffnung bleibt frei. Die gestrichelte Spielroute nutzt die Bildkoordinaten der Halle. Das orange Ticket startet eine eigene GSAP-Sequenz mit fünf Textwechseln. Bei reduzierter Bewegung bleiben Bildausschnitt und Schrift ruhig. Der Vergleich zeigt zuerst Original und Lichtentwurf nebeneinander. Fotoabzüge auf kariertem Papier und das orange Schlussplakat unterscheiden sich bewusst vom dunklen Partnerbereich.
