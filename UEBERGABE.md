@@ -117,3 +117,10 @@ GitHub Pages veröffentlicht main direkt unter https://masters.kaderwerk.pro/. D
 
 - [x] Alte Bildkante schnitt durch die Querlatte. Übergang jetzt oberhalb des Tors und unter den Tafeln, mit weichem Rand. Das hochgezogene Netz auf dem Originalfoto bleibt erhalten. Jahresmarke links und Bildposition für schmale Geräte angepasst.
 - [x] Fünf Motive neu exportiert, jeweils 1800 x 1350 unter 250 KB. Logo, Linkvorschau und sechs PDF-Seiten visuell geprüft. Originale Tribünenaufnahme mit 638 x 480 begrenzt die Detailtreue der bestehenden Tafeln. Für Print eine höher aufgelöste Originalaufnahme bevorzugen.
+
+## 16.12.2026 · Flutlichtausgabe
+
+- [x] Hallenentwurf als bildfüllender Einstieg, neuer Schriftzug mit gezeichneter 27, Scrollübergang und Linkvorschau.
+- [x] Galerie als Fotoabzüge, Partnerauswahl für Bande, Countdown und Fanblockpreis.
+- [x] Chrome bei 320, 390, 768, 1024 und 1280 Pixeln getestet. Menü, Hallenwechsel, Galerie, Countdown und Bandenvorschau geprüft.
+- [ ] Termin und Spielort bleiben offen. Die ursprüngliche PDF wurde gestalterisch nicht verändert.
